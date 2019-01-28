@@ -96,11 +96,6 @@ interface AuthorTemplateProps {
       twitter?: string;
       facebook?: string;
       location?: string;
-      profile_image?: {
-        childImageSharp: {
-          fluid: any;
-        };
-      };
       bio?: string;
       avatar: {
         childImageSharp: {
@@ -157,11 +152,6 @@ const Author: React.FunctionComponent<AuthorTemplateProps> = props => {
         <header
           className="no-cover"
           css={[outer, SiteHeader]}
-          style={{
-            backgroundImage: author.profile_image
-              ? `url(${author.profile_image.childImageSharp.fluid.src})`
-              : '',
-          }}
         >
           <div css={inner}>
             <SiteNav isHome={false} />
