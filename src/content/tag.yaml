@@ -1,0 +1,6 @@
+- id: speeches
+  description: Some of the greatest words ever spoken.
+  image: img/speeches-cover.jpg
+- id: Getting Started
+  description: start here
+  image: img/testimg-cover.jpg
