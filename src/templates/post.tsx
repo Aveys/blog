@@ -283,6 +283,7 @@ const PageTemplate: React.FunctionComponent<PageTemplateProps> = props => {
                       </>
                     )}
                 </PostFullMeta>
+
                 <PostFullTitle>{post.frontmatter.title}</PostFullTitle>
               </PostFullHeader>
 
@@ -300,7 +301,7 @@ const PageTemplate: React.FunctionComponent<PageTemplateProps> = props => {
               {config.showSubscribe && <Subscribe title={config.title} />}
 
               <PostFullFooter>
-                <AuthorCard author={post.frontmatter.author} />
+                <AuthorCard author={post.frontmatter.author} postDate={post.frontmatter.date} />
                 <PostFullFooterRight authorId={post.frontmatter.author.id} />
               </PostFullFooter>
             </article>
@@ -314,7 +315,6 @@ const PageTemplate: React.FunctionComponent<PageTemplateProps> = props => {
               {props.data.relatedPosts && (
                 <ReadNextCard tags={post.frontmatter.tags} relatedPosts={props.data.relatedPosts} />
               )}
-
               {props.pageContext.prev && <PostCard post={props.pageContext.prev} />}
               {props.pageContext.next && <PostCard post={props.pageContext.next} />}
             </ReadNextFeed>

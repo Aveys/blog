@@ -28,8 +28,8 @@ export interface WebsiteConfig {
 }
 
 const config: WebsiteConfig = {
-  title: 'Titre provisoire',
-  description: 'Voyage en amerique du nord',
+  title: 'Foxtrotteur',
+  description: 'Un renard français en Amerique du nord',
   coverImage: 'img/blog-cover.jpg',
   lang: 'fr',
   siteUrl: 'https://gatsby-casper.netlify.com',

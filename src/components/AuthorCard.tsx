@@ -35,9 +35,10 @@ const AuthorCardContent = styled.section`
 
 export interface AuthorCardProps {
   author: any;
+  postDate: string;
 }
 
-const AuthorCard: React.FunctionComponent<AuthorCardProps> = ({ author }) => {
+const AuthorCard: React.FunctionComponent<AuthorCardProps> = ({ author, postDate }) => {
   return (
     <AuthorCardSection>
       {/* TODO: default avatar */}
@@ -47,13 +48,7 @@ const AuthorCard: React.FunctionComponent<AuthorCardProps> = ({ author }) => {
         <AuthorCardName>
           <Link to={`/author/${_.kebabCase(author.id)}/`}>{author.id}</Link>
         </AuthorCardName>
-        {author.bio ? (
-          <p>{author.bio}</p>
-        ) : (
-          <p>
-            Read <Link to={`/author/${_.kebabCase(author.id)}/`}>more posts</Link> by this author.
-          </p>
-        )}
+          <p>Ecrit le {postDate} </p>
       </AuthorCardContent>
     </AuthorCardSection>
   );
