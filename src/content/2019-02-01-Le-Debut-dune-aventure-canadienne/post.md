@@ -1,8 +1,8 @@
 ---
 layout: post
-title: le début d'une aventure canadienne
+title: Le début d'une aventure canadienne
 image: ./Canada-Flag.jpg
-author: arthur
+author: Arthur
 date: 2018-09-31T09:00:00.000Z
 tags: 
   - Préparation au départ

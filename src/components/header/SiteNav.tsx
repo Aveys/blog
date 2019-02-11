@@ -26,7 +26,7 @@ const SiteNavStyles = css`
   align-items: flex-start;
   overflow-y: hidden;
   height: 40px;
-  font-size: 1.2rem;
+  font-size: 1.6rem;
 `;
 
 const SiteNavLeft = styled.div`
@@ -50,11 +50,12 @@ const SiteNavLeft = styled.div`
 
 const NavStyles = css`
   display: flex;
-  margin: 0 0 0 -12px;
+  margin: 0 0 0 10px;
   padding: 0;
   list-style: none;
 
   li {
+    text-shadow: 0 0 9px #000;
     display: block;
     margin: 0;
     padding: 0;
@@ -87,6 +88,7 @@ const SiteNavRight = styled.div`
 `;
 
 const SocialLinks = styled.div`
+  text-shadow: 0 0 9px #000;
   flex-shrink: 0;
   display: flex;
   align-items: center;

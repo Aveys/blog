@@ -9,6 +9,8 @@ import PostCard from '../components/PostCard';
 import Wrapper from '../components/Wrapper';
 import IndexLayout from '../layouts';
 import config from '../website-config';
+import FloatingMenu from '../components/FloatingMenu/FloatingMenu'
+
 import {
   inner,
   outer,
@@ -121,6 +123,7 @@ const IndexPage: React.FunctionComponent<IndexProps> = props => {
         <meta property="og:image:height" content={height} />
       </Helmet>
       <Wrapper>
+        <FloatingMenu/>
         <header
           css={[outer, SiteHeader]}
           style={{
@@ -140,7 +143,9 @@ const IndexPage: React.FunctionComponent<IndexProps> = props => {
           </div>
         </header>
         <main id="site-main" css={[SiteMain, outer]}>
+
           <div css={inner}>
+
             <div css={[PostFeed, PostFeedRaise]}>
               {props.data.allMarkdownRemark.edges.map(post => {
                 // filter out drafts in production
