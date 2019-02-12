@@ -25,6 +25,10 @@ export interface WebsiteConfig {
    * this is the hidden input field name
    */
   mailchimpName?: string;
+  /**
+   * Gmaps Api Key
+   */
+  mapsKey: string;
 }
 
 const config: WebsiteConfig = {
@@ -35,6 +39,7 @@ const config: WebsiteConfig = {
   siteUrl: 'https://foxtrotteur.fr',
   facebook: 'https://www.facebook.com/',
   twitter: 'https://twitter.com/fofoxfra',
+  mapsKey: 'AIzaSyCNyWbUTd1wdE2oICUcXHvJ--2dexEwX3w',
   showSubscribe: false
 };
 

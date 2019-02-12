@@ -37,13 +37,14 @@ class FloatingMenu extends React.Component<FloatingMenuProps, FloatingMenuState>
         let buttons = [];
         let className = "floating-menu";
         let icon = "location_on";
+        let href = "#modal-close";
 
         if (this.state.toggled) {
             className += " open";
             icon = "clear";
-
+            href = "#locationPanel"
         }
-        buttons.push(<FloatingMenuItem label="" icon={icon} action={this.toggleMenu.bind(this)} key="m"/>);
+        buttons.push(<FloatingMenuItem icon={icon} action={this.toggleMenu.bind(this)} href={href} key="m"/>);
 
         return(<StyledFloatingMenu className={className}>
                 {buttons}

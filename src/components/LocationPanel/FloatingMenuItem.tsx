@@ -3,8 +3,8 @@ import styled from "@emotion/styled";
 
 interface FloatingMenuItemProps {
     action : any,
-    label : string,
-    icon: string
+    icon: string,
+    href: string
 }
 
 const FloatingMenuIconDiv = styled.div`
@@ -23,6 +23,9 @@ const MaterialIconsI = styled.i`
     font-size: 32px;
 	color: #000;
 	vertical-align: middle;
+	a {
+	    text-decoration: none;
+	}
 `;
 class FloatingMenuItem extends React.Component<FloatingMenuItemProps> {
 
@@ -32,17 +35,10 @@ class FloatingMenuItem extends React.Component<FloatingMenuItemProps> {
 
     render() {
 
-        let label;
-
-        if (this.props.label) {
-            label = <label>{this.props.label}</label>;
-        }
-
         return (<div
             onClick={this.handleClick.bind(this)}
             className="floating-menu-item">
-            {label}
-            <FloatingMenuIconDiv><MaterialIconsI className="material-icons">{this.props.icon}</MaterialIconsI></FloatingMenuIconDiv>
+            <FloatingMenuIconDiv><MaterialIconsI className="material-icons"><a href={this.props.href}>{this.props.icon}</a></MaterialIconsI></FloatingMenuIconDiv>
         </div>);
     }
 }
