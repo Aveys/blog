@@ -2,7 +2,7 @@ import { Global, css } from '@emotion/core';
 import { darken, lighten } from 'polished';
 import * as React from 'react';
 import Helmet from 'react-helmet';
-
+import favicon from '../../src/fox-face.png';
 import { colors } from '../styles/colors';
 // @ts-ignore
 
@@ -482,7 +482,7 @@ const IndexLayout: React.FunctionComponent<IndexProps> = props => {
   return (
     <div className={props.className}>
       <Helmet>
-          <link href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAAD///9W///////////////////////////C/vv64v/++v////yx+Pr7/////f////////////////////////87////Vv///////////////+z/9fvs//b7TX//+wAn//w6bv/8ADv/+/7/+fzo//X8////////////////////O////1bh6P/8BUb//AAk//wAVvn6AAD++x9Z//oABf/+ACD//RBO//sAAP77ebL4+v///////////////////zv///9WzP/8+wBH//0AAP//AAD//AAA//wAAP//AAD//wAA//8AAP//AAD//Iql//z///////////////////87////Vvr//fr////8G1b//AAA//wAAP/8AAj//wAI//8ACP//AAf//wAB//wrXv/8////////////////////O////1b////9/////////////P/9AAv/+wAS//8AE///ABP//wAS//8ACv/79/X//f///////////////////zv///9W/////////////////////Nz//vuk5/z8yv/7+rj38fyV1/T8w+34+////vz///////////////////87////Vv/////////8///8/Oz/+v/x//r/9v/6/3GYdPp/pn/77v/u/+f/7v/g/+7/9f/z/P///fz/////////O////1b////83v/8/rP3/vxus//8NXz//AxT//wAQP/8AED//BBX//w5fv38cbT4/LLz8/zR/+/+///7/P///zvO4f9TK3j//AA3//0NSv//AhtS/wA0//8AOP//ADz//wA7//8ANv//ADD//wQdUf8AN///ADv//S17/fyuzv84m7b/UwAX//8AHf//ACX//wA9//8AMv//ADb//wA5//8AOf//ADX//wAw//8AOv//AB7//wAX//8AE///eaP/Of///1ZpkP/8AB7//wAm//8ALP//ADH//wA0//8AOP//ADf//wAz//8AL///ACn//wAf//8AGP//apH//P///zv///9W/////AAg//8AJf//ACn//wAr//8ALv//ADD//wAv//8AK///ACj//wAk//8AH///ABz//v////3///87////Vkt8//s0lP//ADH//wAq//8ALP//AC7//wAw//8AL///ACv//wAo//8AJP//ACz//w9t//+YtP/7////O5GsplIAKP/9DmX//zlw//wKS//9AC///wAx//8AM///ADH//wAt//8AKv//B0n//Rle//0Wdf//ACbb+v//8zp/n4tUfJ2++f//+Pr//////////qC5//wdWf/8AC///QAx//0fWv/8orv//P////7////+2+To+ViAm/ry9dE5AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==" rel="icon" type="image/x-icon"/>
+          <link rel="icon" type="image/png" sizes="128x128" href={favicon} />
           <link href="https://fonts.googleapis.com/css?family=Merienda" rel="stylesheet"/>
           <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
       </Helmet>

@@ -36,7 +36,6 @@ const ModalContainerDiv = styled.div`
     position: fixed;
     background-color: #fff;
     width: 70%;
-    max-width: 400px;
     left: 50%;
     padding: 20px;
     border-radius: 5px;
@@ -49,37 +48,77 @@ const ModalCss = css`
 `;
 
 const DateMAJ = styled.i`
-  text-align: right;
+  float: right;
+  padding-top: 10px;
 `;
 
+const Divider = styled.hr`
+margin: 0
+margin-block-end: 7.5px;
+margin-block-start 7.5px;
+`;
+
+
 interface LocationPanelProps {
-    name: string,
-    updatedAt: object,
-    place: string
+  name: string,
+  updatedAt: object,
+  place: string
+}
+interface LocationPanelState {
+  width: number;
 }
 
-
-class LocationPanel extends React.Component<LocationPanelProps> {
-
-    formatingDate():string{
-      const date = moment(this.props.updatedAt);
-      return date.format('DD-MM-YYYY');
-    }
+class LocationPanel extends React.Component<LocationPanelProps, LocationPanelState> {
+  private getRectsInterval: any;
 
 
-    render(): React.ReactNode {
-        return (
-            <div css={ModalCss}>
-                <ModalDiv className="modal" id="locationPanel">
-                    <ModalContainerDiv className="modal-container">
-                      <p> Je suis actuellement <b>{this.props.name}</b></p>
-                        <LocationMap width={640} height={200} place={this.props.place}/>
-                      <p><DateMAJ>Mis à jour le {this.formatingDate()}</DateMAJ></p>
-                    </ModalContainerDiv>
-                </ModalDiv>
-                <FloatingMenu/>
-            </div>);
-    }
+  constructor(props: Readonly<LocationPanelProps>) {
+    super(props);
+    this.state = {
+      width: 0
+    };
+    this.getRectsInterval = undefined;
+
+  }
+
+  formatingDate(): string {
+    const date = moment(this.props.updatedAt);
+    return date.format('DD-MM-YYYY');
+  }
+
+
+  componentDidMount(): void {
+    this.getRectsInterval = setInterval(() => {
+      this.setState( state => {
+        const el = document.getElementsByClassName("modal-container")[0];
+        if(el && el !== undefined){
+          const width = el.getBoundingClientRect().width;
+          if(width > 1 && width !== state.width){
+            const size = width - 40;
+            return {width: size}
+          }
+        }
+      })
+    })
+  }
+
+  componentWillUnmount(): void {
+    clearInterval(this.getRectsInterval);
+  }
+
+  render(): React.ReactNode {
+    return (
+      <div css={ModalCss}>
+        <ModalDiv className="modal" id="locationPanel">
+          <ModalContainerDiv className="modal-container">
+            <h3> Je suis actuellement <b>{this.props.name}</b></h3><Divider/>
+            <LocationMap width={this.state.width} height={300} place={this.props.place}/>
+            <p><DateMAJ>Mis à jour le {this.formatingDate()}</DateMAJ></p>
+          </ModalContainerDiv>
+        </ModalDiv>
+        <FloatingMenu/>
+      </div>);
+  }
 }
 
 export default LocationPanel;

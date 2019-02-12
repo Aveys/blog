@@ -37,7 +37,7 @@ const config: WebsiteConfig = {
   coverImage: 'img/blog-cover.jpg',
   lang: 'fr',
   siteUrl: 'https://foxtrotteur.fr',
-  facebook: 'https://www.facebook.com/',
+  facebook: 'https://fb.me/Foxtrotteur',
   twitter: 'https://twitter.com/fofoxfra',
   mapsKey: 'AIzaSyCNyWbUTd1wdE2oICUcXHvJ--2dexEwX3w',
   showSubscribe: false

@@ -1,12 +1,14 @@
 ---
 layout: post
-title: Le début d'une aventure canadienne
+title: C'est pour bientôt !
 image: ./Canada-Flag.jpg
 author: Arthur
-date: 2018-09-31T09:00:00.000Z
+date: 2019-02-12T09:00:00.000Z
 tags: 
   - Préparation au départ
 draft: false
 ---
 
 Hello tout le monde !
+
+La partie technique du blog est enfin finie (quelques petites retouches qui restent encore à traiter), le contenu arrive dans les prochains jours 😉

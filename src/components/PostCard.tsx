@@ -240,7 +240,7 @@ const PostCard: React.FunctionComponent<PostCardProps> = ({ post }) => {
               </Link>
             </AuthorListItem>
           </AuthorList>
-          <ReadingTime>{post.timeToRead} min read</ReadingTime>
+          <ReadingTime>{post.timeToRead} min de lecture</ReadingTime>
         </PostCardMeta>
       </PostCardContent>
     </article>

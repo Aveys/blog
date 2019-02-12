@@ -2,7 +2,7 @@ import { Link } from 'gatsby';
 import * as _ from 'lodash';
 import * as React from 'react';
 import styled from '@emotion/styled';
-
+import moment from 'moment';
 import { colors } from '../styles/colors';
 import { AuthorProfileImage } from '../styles/shared';
 
@@ -48,7 +48,7 @@ const AuthorCard: React.FunctionComponent<AuthorCardProps> = ({ author, postDate
         <AuthorCardName>
           <Link to={`/author/${_.kebabCase(author.id)}/`}>{author.id}</Link>
         </AuthorCardName>
-          <p>Ecrit le {postDate} </p>
+          <p>Ecrit le {moment(postDate).format('DD/MM/YYYY')} </p>
       </AuthorCardContent>
     </AuthorCardSection>
   );
