@@ -1,6 +1,6 @@
-import { graphql } from 'gatsby';
+import {graphql} from 'gatsby';
 import * as React from 'react';
-import { css } from '@emotion/core';
+import {css} from '@emotion/core';
 import Helmet from 'react-helmet';
 
 import Footer from '../components/Footer';
@@ -9,6 +9,7 @@ import PostCard from '../components/PostCard';
 import Wrapper from '../components/Wrapper';
 import IndexLayout from '../layouts';
 import config from '../website-config';
+
 import {
   inner,
   outer,
@@ -20,7 +21,9 @@ import {
   SiteMain,
   SiteTitle,
 } from '../styles/shared';
-import { PageContext } from '../templates/post';
+import {PageContext} from '../templates/post';
+import {LocationTemplate} from '../templates/location';
+import LocationPanel from "../components/LocationPanel/LocationPanel";
 
 const HomePosts = css`
   @media (min-width: 795px) {
@@ -81,6 +84,11 @@ export interface IndexProps {
         node: PageContext;
       }[];
     };
+    allLocationYaml: {
+      edges: {
+        node: LocationTemplate;
+      }[];
+    }
   };
 }
 
@@ -90,23 +98,24 @@ const IndexPage: React.FunctionComponent<IndexProps> = props => {
   return (
     <IndexLayout css={HomePosts}>
       <Helmet>
-        <html lang={config.lang} />
+        <html lang={config.lang}/>
         <title>{config.title}</title>
-        <meta name="description" content={config.description} />
-        <meta property="og:site_name" content={config.title} />
-        <meta property="og:type" content="website" />
-        <meta property="og:title" content={config.title} />
-        <meta property="og:description" content={config.description} />
-        <meta property="og:url" content={config.siteUrl} />
+        <meta name="description" content={config.description}/>
+        <meta property="og:site_name" content={config.title}/>
+        <meta property="og:type" content="website"/>
+        <meta property="og:title" content={config.title}/>
+        <meta property="og:description" content={config.description}/>
+        <meta property="og:url" content={config.siteUrl}/>
         <meta
           property="og:image"
           content={config.siteUrl + props.data.header.childImageSharp.fluid.src}
         />
-        {config.facebook && <meta property="article:publisher" content={config.facebook} />}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={config.title} />
-        <meta name="twitter:description" content={config.description} />
-        <meta name="twitter:url" content={config.siteUrl} />
+        {config.facebook && <meta property="article:publisher" content={config.facebook}/>}
+        <meta name="twitter:card" content="summary_large_image"/>
+        <meta name="twitter:title" content={config.title}/>
+        <meta name="twitter:description" content={config.description}/>
+
+        <meta name="twitter:url" content={config.siteUrl}/>
         <meta
           name="twitter:image"
           content={config.siteUrl + props.data.header.childImageSharp.fluid.src}
@@ -117,9 +126,11 @@ const IndexPage: React.FunctionComponent<IndexProps> = props => {
             content={`@${config.twitter.split('https://twitter.com/')[1]}`}
           />
         )}
-        <meta property="og:image:width" content={width} />
-        <meta property="og:image:height" content={height} />
+        <meta property="og:image:width" content={width}/>
+        <meta property="og:image:height" content={height}/>
+        <meta name="google-site-verification" content="GP5_QdYqDS0i-WA_LHHNgWp-YoNTBbi-bA6PkYTsAao"/>
       </Helmet>
+
       <Wrapper>
         <header
           css={[outer, SiteHeader]}
@@ -136,28 +147,35 @@ const IndexPage: React.FunctionComponent<IndexProps> = props => {
               </SiteTitle>
               <SiteDescription>{config.description}</SiteDescription>
             </SiteHeaderContent>
-            <SiteNav isHome={true} />
+            <SiteNav isHome={true}/>
           </div>
         </header>
         <main id="site-main" css={[SiteMain, outer]}>
+
           <div css={inner}>
+
             <div css={[PostFeed, PostFeedRaise]}>
               {props.data.allMarkdownRemark.edges.map(post => {
                 // filter out drafts in production
                 return (
                   (post.node.frontmatter.draft !== true ||
                     process.env.NODE_ENV !== 'production') && (
-                    <PostCard key={post.node.fields.slug} post={post.node} />
+                    <PostCard key={post.node.fields.slug} post={post.node}/>
                   )
                 );
               })}
             </div>
           </div>
         </main>
+        <LocationPanel name={props.data.allLocationYaml.edges[0].node.name}
+                       updatedAt={props.data.allLocationYaml.edges[0].node.updatedAt}
+                       place={props.data.allLocationYaml.edges[0].node.location}/>
         {props.children}
 
-        <Footer />
+        <Footer/>
+
       </Wrapper>
+
     </IndexLayout>
   );
 };
@@ -184,6 +202,15 @@ export const pageQuery = graphql`
         }
       }
     }
+    allLocationYaml(limit:1){
+    edges{
+      node{
+        name
+        location
+        updatedAt
+      }
+    }
+  }
     allMarkdownRemark(limit: 1000, sort: { fields: [frontmatter___date], order: DESC }) {
       edges {
         node {

@@ -2,10 +2,9 @@ import { Global, css } from '@emotion/core';
 import { darken, lighten } from 'polished';
 import * as React from 'react';
 import Helmet from 'react-helmet';
-
+import favicon from '../../src/fox-face.png';
 import { colors } from '../styles/colors';
 // @ts-ignore
-import favicon from '../../src/favicon.ico';
 
 interface IndexProps {
   className?: string;
@@ -483,7 +482,9 @@ const IndexLayout: React.FunctionComponent<IndexProps> = props => {
   return (
     <div className={props.className}>
       <Helmet>
-        <link rel="icon" href={favicon} type="image/x-icon" />
+          <link rel="icon" type="image/png" sizes="128x128" href={favicon} />
+          <link href="https://fonts.googleapis.com/css?family=Merienda" rel="stylesheet"/>
+          <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
       </Helmet>
       <Global styles={GlobalStyles} />
       {props.children}

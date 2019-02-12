@@ -21,7 +21,7 @@ const PageTemplate = css`
 const About: React.FunctionComponent = () => (
   <IndexLayout>
     <Helmet>
-      <title>About</title>
+      <title>Foxtrotteur - A propos</title>
     </Helmet>
     <Wrapper css={PageTemplate}>
       <header css={[outer, SiteHeader]}>
@@ -32,32 +32,31 @@ const About: React.FunctionComponent = () => (
       <main id="site-main" className="site-main" css={[SiteMain, outer]}>
         <article className="post page" css={[PostFull, NoImage]}>
           <PostFullHeader>
-            <PostFullTitle>About</PostFullTitle>
+            <PostFullTitle>A propos</PostFullTitle>
           </PostFullHeader>
 
           <PostFullContent className="post-full-content">
             <div className="post-content">
+              <h2>Qui suis-je ?</h2>
               <p>
-                Ghost is professional publishing platform designed for modern journalism. This is a
-                demo site of a basic Ghost install to give you a general sense of what a new Ghost
-                site looks like when set up for the first time.
+                Je m'appelle Arthur et je quitte ma ville de Lyon le 7 Avril 2019 pour partir en PVT au Canada pour 2 ans (au minimum).
+                J'ai décidé de passer mes premiers mois sur place à faire un grand voyage à travers le Canada et les USA
+                dans une voiture que j'aménagerais en "Camper van".
               </p>
-              <blockquote>
-                <p>
-                  If you'd like to set up a site like this for yourself, head over to{' '}
-                  <a href="https://ghost.org">Ghost.org</a> and start a free 14 day trial to give
-                  Ghost a try!
-                </p>
-              </blockquote>
+              <h2>Pourquoi Foxtrotteur ?</h2>
               <p>
-                If you're a developer: Ghost is a completely open source (MIT) Node.js application
-                built on a JSON API with an Ember.js admin client. It works with MySQL and SQLite,
-                and is publicly available <a href="https://github.com/TryGhost/ghost">on Github</a>.
+                J'utilise depuis longtemps le pseudonyme de <i>"Fofox"</i> sur internet. Pseudonyme lié à l'affection que je porte au renard roux. J'ai pendant longtemps cherché un nom de blog
+                qui puisse faire le lien avec mon pseudonyme et l'on m'a soufflé Foxtrotteur (jeux de mot entre fox (🦊) et globe-trotteur). Immédiatement adopté !
               </p>
+              <h2>Pourquoi un blog ?</h2>
               <p>
-                If you need help with using Ghost, you'll find a ton of useful articles on{' '}
-                <a href="https://help.ghost.org">our knowledgebase</a>, as well as extensive{' '}
-                <a href="https://docs.ghost.org">developer documentation</a>.
+                j'ai voulu créer ce blog afin de vous faire partager mon aventure de la préparation du départ à mon retour (si il y en a
+                un 😊) sous forme de récit de ma vie au jour le jour, le tout agrémenté de photos et vidéos. Je ne suis aucune un expert en montage
+                ou photographie donc ne m'en voulez pas si la qualité laisse à désirer !
+              </p>
+              <h2> Contact</h2>
+              <p>
+                Si vous voulez me contacter, vous pouvez m'envoyer un email à <a href={"mailto:contact@foxtrotteur.fr"}> contact@foxtrotteur.fr</a>
               </p>
             </div>
           </PostFullContent>

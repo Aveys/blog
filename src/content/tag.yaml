@@ -1,6 +1,3 @@
-- id: speeches
-  description: Some of the greatest words ever spoken.
+- id: Préparation au départ
+  description: Toutes les étapes avant d'arriver
   image: img/speeches-cover.jpg
-- id: Getting Started
-  description: start here
-  image: img/testimg-cover.jpg

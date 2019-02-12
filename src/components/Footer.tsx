@@ -70,10 +70,9 @@ const Footer: React.FunctionComponent = () => {
     <footer css={[outer, SiteFooter]}>
       <div css={[inner, SiteFooterContent]}>
         <section className="copyright">
-          <Link to="/">{config.title}</Link> &copy; {new Date().getFullYear()}
+          <Link to="/">{config.title}</Link> &copy; {new Date().getFullYear()} &nbsp;&nbsp;&nbsp;&nbsp; Made with gatsbyJS & deployed on Netlify
         </section>
         <SiteFooterNav>
-          <Link to="/">Latest Posts</Link>
           {config.facebook && (
             <a href={config.facebook} target="_blank" rel="noopener noreferrer">
               Facebook
@@ -84,12 +83,6 @@ const Footer: React.FunctionComponent = () => {
               Twitter
             </a>
           )}
-
-          <a href="https://ghost.org" target="_blank" rel="noopener noreferrer">
-            Ghost
-          </a>
-
-          <a href="/rss.xml">RSS</a>
         </SiteFooterNav>
       </div>
     </footer>

@@ -21,14 +21,17 @@ export const SiteMain = css`
 `;
 
 export const SiteTitle = styled.h1`
+  font-family: 'Merienda', cursive;
   z-index: 10;
   margin: 0;
+  text-shadow: 0 0 10px #FF8000;
   padding: 0;
   font-size: 3.8rem;
   font-weight: 700;
 `;
 
 export const SiteDescription = styled.h2`
+  text-shadow: 0 0 9px #000;
   z-index: 10;
   margin: 0;
   padding: 5px 0;

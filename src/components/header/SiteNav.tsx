@@ -26,7 +26,7 @@ const SiteNavStyles = css`
   align-items: flex-start;
   overflow-y: hidden;
   height: 40px;
-  font-size: 1.2rem;
+  font-size: 1.6rem;
 `;
 
 const SiteNavLeft = styled.div`
@@ -50,11 +50,12 @@ const SiteNavLeft = styled.div`
 
 const NavStyles = css`
   display: flex;
-  margin: 0 0 0 -12px;
+  margin: 0 0 0 10px;
   padding: 0;
   list-style: none;
 
   li {
+    text-shadow: 0 0 9px #000;
     display: block;
     margin: 0;
     padding: 0;
@@ -87,6 +88,7 @@ const SiteNavRight = styled.div`
 `;
 
 const SocialLinks = styled.div`
+  text-shadow: 0 0 9px #000;
   flex-shrink: 0;
   display: flex;
   align-items: center;
@@ -142,16 +144,13 @@ class SiteNav extends React.Component<SiteNavProps, SiteNaveState> {
           <ul css={NavStyles} role="menu">
             {/* TODO: mark current nav item - add class nav-current */}
             <li role="menuitem">
-              <Link to="/">Home</Link>
+              <Link to="/">Accueil</Link>
             </li>
             <li role="menuitem">
-              <Link to="/about">About</Link>
+              <Link to="/tags/preparation-au-depart/">Préparation au départ</Link>
             </li>
             <li role="menuitem">
-              <Link to="/tags/getting-started/">Getting Started</Link>
-            </li>
-            <li role="menuitem">
-              <Link to="/tags/tests/">Tests</Link>
+              <Link to="/about">A propos</Link>
             </li>
           </ul>
         </SiteNavLeft>
