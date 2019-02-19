@@ -118,6 +118,18 @@ export const PostFullContent = styled.section`
     video {
       width: 100%;
     }
+    .emojione {
+    
+    width: auto;
+  }
+  }
+  
+  img.emojione {
+    margin: 0;
+    display: inline-block;
+    transform: scale(0.5);
+    transform-origin: 0 50%;
+    margin-right: -32px;
   }
 
   img[src$='#full'] {

@@ -2,9 +2,9 @@ import { Global, css } from '@emotion/core';
 import { darken, lighten } from 'polished';
 import * as React from 'react';
 import Helmet from 'react-helmet';
+// @ts-ignore
 import favicon from '../../src/fox-face.png';
 import { colors } from '../styles/colors';
-// @ts-ignore
 
 interface IndexProps {
   className?: string;

@@ -5,6 +5,8 @@ import { lighten } from 'polished';
 import * as React from 'react';
 import styled from '@emotion/styled';
 import { css } from '@emotion/core';
+import moment from 'moment';
+import 'moment/locale/fr';
 
 import { colors } from '../styles/colors';
 import { PageContext } from '../templates/post';
@@ -240,7 +242,8 @@ const PostCard: React.FunctionComponent<PostCardProps> = ({ post }) => {
               </Link>
             </AuthorListItem>
           </AuthorList>
-          <ReadingTime>{post.timeToRead} min de lecture</ReadingTime>
+          {/*<ReadingTime>{post.timeToRead} min de lecture</ReadingTime>*/}
+          <ReadingTime>{moment(post.frontmatter.date).locale('fr').format('L')}</ReadingTime>
         </PostCardMeta>
       </PostCardContent>
     </article>
