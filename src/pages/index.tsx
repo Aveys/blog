@@ -22,6 +22,7 @@ import {
   SiteTitle,
 } from '../styles/shared';
 import {PageContext} from '../templates/post';
+// @ts-ignore
 import {LocationTemplate} from '../templates/location';
 import LocationPanel from "../components/LocationPanel/LocationPanel";
 

@@ -9,7 +9,7 @@ const ModalDiv = styled.div`
     width: 
     :before {
         content: "";
-        position: fixed;
+        position: absolute;
         display: none;
         background-color: rgba(0,0,0,.8);
         top: 0;
@@ -33,7 +33,7 @@ const ModalDiv = styled.div`
 `;
 const ModalContainerDiv = styled.div`
     z-index: 99999999;
-    position: fixed;
+    position: absolute;
     background-color: #fff;
     width: 70%;
     left: 50%;
@@ -58,6 +58,17 @@ margin-block-end: 7.5px;
 margin-block-start 7.5px;
 `;
 
+const CloseIcon = styled.i`
+  float: right;
+  .cross-close {
+    color: #000;
+    
+  }
+ .cross-close:hover {
+      color: #26a6ed;
+      text-decoration: none;
+    }
+`;
 
 interface LocationPanelProps {
   name: string,
@@ -111,7 +122,8 @@ class LocationPanel extends React.Component<LocationPanelProps, LocationPanelSta
       <div css={ModalCss}>
         <ModalDiv className="modal" id="locationPanel">
           <ModalContainerDiv className="modal-container">
-            <h3> Je suis actuellement <b>{this.props.name}</b></h3><Divider/>
+            <h3> Je suis actuellement <b>{this.props.name}</b><CloseIcon className="material-icons"><a
+              href="#modal-close" className="cross-close">clear</a></CloseIcon></h3><Divider/>
             <LocationMap width={this.state.width} height={300} place={this.props.place}/>
             <p><DateMAJ>Mis à jour le {this.formatingDate()}</DateMAJ></p>
           </ModalContainerDiv>
