@@ -11,6 +11,7 @@ module.exports = {
   },
   plugins: [
     'gatsby-plugin-sharp',
+    'gatsby-plugin-sitemap',
     {
       resolve: 'gatsby-source-filesystem',
       options: {
@@ -35,6 +36,7 @@ module.exports = {
             resolve: 'gatsby-remark-emoji', // <-- this adds emoji
             options: {
               emojiConversion: 'toImage',
+              emojiSize: 64,
             }
           },
           'gatsby-remark-abbr',

@@ -147,7 +147,7 @@ class SiteNav extends React.Component<SiteNavProps, SiteNaveState> {
               <Link to="/">Accueil</Link>
             </li>
             <li role="menuitem">
-              <Link to="/tags/preparation-au-depart/">Préparation au départ</Link>
+              <Link to="/categories">Catégories</Link>
             </li>
             <li role="menuitem">
               <Link to="/about">A propos</Link>
