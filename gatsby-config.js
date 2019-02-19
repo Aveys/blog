@@ -31,6 +31,12 @@ module.exports = {
           'gatsby-remark-prismjs',
           'gatsby-remark-copy-linked-files',
           'gatsby-remark-smartypants',
+          {
+            resolve: 'gatsby-remark-emoji', // <-- this adds emoji
+            options: {
+              emojiConversion: 'toImage',
+            }
+          },
           'gatsby-remark-abbr',
           {
             resolve: 'gatsby-remark-images',

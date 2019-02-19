@@ -8,7 +8,8 @@ tags:
   - Préparation au départ
 draft: false
 ---
-Bonjour à tous ! 
+Bonjour à tous ! :wave:
+
 Voilà il est l’heure de commencer à écrire sur ce blog, le départ étant imminent.
 En effet, je pars le 7 Avril pour (théoriquement) 2 ans au Canada. Je vais profiter de ce premier billet de blog pour vous décrire plus en détail cette « aventure »
 
