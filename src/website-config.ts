@@ -33,7 +33,7 @@ export interface WebsiteConfig {
 
 const config: WebsiteConfig = {
   title: 'Foxtrotteur',
-  description: 'Un renard français en Amerique du nord',
+  description: 'Un renard français en Amérique du nord',
   coverImage: 'img/blog-cover.jpg',
   lang: 'fr',
   siteUrl: 'https://foxtrotteur.fr',
