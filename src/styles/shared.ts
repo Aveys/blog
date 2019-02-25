@@ -78,7 +78,6 @@ export const SocialLink = css`
 export const SiteHeader = css`
   position: relative;
   padding-top: 12px;
-  padding-bottom: 12px;
   color: #fff;
   /* background: color(var(--darkgrey) l(-5%)) no-repeat center center; */
   background: ${darken('0.05', colors.darkgrey)} no-repeat center center;
