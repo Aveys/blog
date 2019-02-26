@@ -14,13 +14,13 @@ import SiteNavLogo from './SiteNavLogo';
 
 const HomeNavRaise = css`
  border-radius: 5px;
-    background-color: rgba(210, 93, 36, 0.5);
+    background-color: rgba(71, 70, 70, 0.8);
   @media (min-width: 900px) {
     position: relative;
     top: -70px;
     z-index:auto;
     border-radius: 5px;
-    background-color: rgba(210, 93, 36, 0.5);
+    background-color: rgba(71, 70, 70, 0.8);
   }
 `;
 
