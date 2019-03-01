@@ -59,6 +59,8 @@ list-style: none;
 
 const CategoryDivider = styled.hr`
   margin: 30px 0 30px 0;
+    box-shadow: none;
+    background: none;
 `;
 
 interface CategorieProps {
