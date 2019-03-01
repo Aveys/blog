@@ -33,7 +33,7 @@ Le modèle Grand Caravan de Dodge semble tout indiqué car il est le seul à dis
 |    Moins   d’aménagement à faire    |    Moins   discret    |
 
 Je pense donc plutôt partir sur la deuxième solution puisque je n’ai que 3 semaines à Montréal avant mon départ et aucun garage où je puisse faire mes travaux.
-Pour acheter une voiture, ça se passe sur kijiji.ca (l’équivalent de notre bon con) et sur les groupes marketplace de Facebook.
+Pour acheter une voiture, ça se passe sur [kijiji.ca](https://kijiji.ca) (l’équivalent de notre bon coin) et sur les groupes marketplace de Facebook.
 Il est aussi possible de trouver une voiture déjà aménagé par un pvtistes ou voyageur mais ce sont des offres qui restent rares…
 
 Pour les aménagements, je vais partir sur la construction d’une sorte de sommier en contreplaqué à mettre tout le long de l’arrière pour accueillir mes 1m90 avec un matelas de mousse au-dessus et un bon sac de couchage. Je pense aussi investir dans un panneau solaire pour pouvoir charger mes appareils électroniques la nuit. C’est un peu plus complexe et assez couteux que visser des planches de bois mais ça devrait le faire 😊
