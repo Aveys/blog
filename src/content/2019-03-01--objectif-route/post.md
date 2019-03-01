@@ -86,7 +86,7 @@ Une fois à Victoria, je reprendrai la route vers Tofino pour dire au revoir à 
 
 **Départ:** Victoria, **Arrivée:** Toronto, **Distance:** 5866km, **Durée:** 30j
 
-##Bilan
+## Bilan
 Et ça conclue cet itinéraire. Pfiou, c’était long ! Ce n’est qu’un programme de base et tout ne se passera surement pas comme prévu mais c’est une bonne base de travail.
 
 Petit tableau récapitulatif pour finir :
