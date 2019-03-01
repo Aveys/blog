@@ -109,7 +109,7 @@ export const PostFullContent = styled.section`
   video {
     display: block;
     margin: 1.5em auto;
-    max-width: 1040px;
+    max-width: 840px;
     height: auto;
   }
 
@@ -130,6 +130,7 @@ export const PostFullContent = styled.section`
     transform: scale(0.5);
     transform-origin: 0 50%;
     margin-right: -32px;
+    margin-top: -16px;
   }
 
   img[src$='#full'] {

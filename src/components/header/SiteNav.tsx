@@ -8,13 +8,19 @@ import { SocialLink } from '../../styles/shared';
 import config from '../../website-config';
 import Facebook from '../icons/facebook';
 import Twitter from '../icons/twitter';
+import RSS from '../icons/rss';
 import SubscribeModal from '../subsribe/SubscribeOverlay';
 import SiteNavLogo from './SiteNavLogo';
 
 const HomeNavRaise = css`
+ border-radius: 5px;
+    background-color: rgba(71, 70, 70, 0.8);
   @media (min-width: 900px) {
     position: relative;
     top: -70px;
+    z-index:auto;
+    border-radius: 5px;
+    background-color: rgba(71, 70, 70, 0.8);
   }
 `;
 
@@ -67,7 +73,7 @@ const NavStyles = css`
     margin: 0;
     padding: 10px 12px;
     color: #fff;
-    opacity: 0.8;
+    opacity: 0.7;
   }
 
   li a:hover {
@@ -89,6 +95,7 @@ const SiteNavRight = styled.div`
 
 const SocialLinks = styled.div`
   text-shadow: 0 0 9px #000;
+  color: #FFF
   flex-shrink: 0;
   display: flex;
   align-items: center;
@@ -101,7 +108,7 @@ const SubscribeButton = styled.a`
   display: block;
   padding: 4px 10px;
   border: #fff 1px solid;
-  color: #fff;
+  color: #3b5998;
   font-size: 1.2rem;
   line-height: 1em;
   border-radius: 10px;
@@ -147,7 +154,10 @@ class SiteNav extends React.Component<SiteNavProps, SiteNaveState> {
               <Link to="/">Accueil</Link>
             </li>
             <li role="menuitem">
-              <Link to="/tags/preparation-au-depart/">Préparation au départ</Link>
+              <Link to="/categories">Catégories</Link>
+            </li>
+            <li role="menuitem">
+              <Link to="/timeline">Timeline</Link>
             </li>
             <li role="menuitem">
               <Link to="/about">A propos</Link>
@@ -178,6 +188,11 @@ class SiteNav extends React.Component<SiteNavProps, SiteNaveState> {
                 <Twitter />
               </a>
             )}
+            <a
+              css={SocialLink}
+              href="/rss.xml"
+              title="Rss"
+            ><RSS/></a>
           </SocialLinks>
           {config.showSubscribe && (
             <SubscribeButton onClick={this.openModal}>Subscribe</SubscribeButton>

@@ -4,13 +4,31 @@ module.exports = {
   siteMetadata: {
     title: 'Titre temporaire',
     description: 'Voyage en amérique du nord',
-    siteUrl: 'https://gatsby-casper.netlify.com', // full path to blog - no ending slash
+    siteUrl: 'https://foxtrotteur.fr', // full path to blog - no ending slash
   },
   mapping: {
     'MarkdownRemark.frontmatter.author': 'AuthorYaml',
   },
   plugins: [
     'gatsby-plugin-sharp',
+    {
+      resolve: 'gatsby-plugin-sitemap',
+      options: {
+        serialize: ({site, allSitePage}) =>
+          allSitePage.edges.map(edge => {
+            let freq = 'weekly';
+            const url = site.siteMetadata.siteUrl + edge.node.path;
+            if (!edge.node.path || edge.node.path === '/' || url.includes('timeline') || url.includes('categories')) {
+              freq = "daily"
+            }
+            return {
+              url: site.siteMetadata.siteUrl + edge.node.path,
+              changefreq: freq,
+              priority: 0.7,
+            }
+          }),
+      }
+    },
     {
       resolve: 'gatsby-source-filesystem',
       options: {
@@ -61,6 +79,8 @@ module.exports = {
     'gatsby-transformer-sharp',
     'gatsby-plugin-react-helmet',
     'gatsby-transformer-yaml',
+    'gatsby-plugin-netlify',
+    'gatsby-plugin-netlify-cache',
     'gatsby-plugin-feed',
     {
       resolve: 'gatsby-plugin-postcss',

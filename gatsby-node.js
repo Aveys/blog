@@ -12,11 +12,11 @@ exports.onCreateNode = ({ node, actions, getNode }) => {
     case 'MarkdownRemark': {
       const { permalink, layout, primaryTag } = node.frontmatter;
       const { relativePath } = getNode(node.parent);
-
+      const sanitizedPath = relativePath.replace(/20\d{2}-\d{2}-\d{2}--/, '');
       let slug = permalink;
 
       if (!slug) {
-        slug = `/${relativePath.replace('.md', '')}/`;
+        slug = `/${sanitizedPath.replace('.md', '')}/`;
       }
 
       // Used to generate URL to view this content.

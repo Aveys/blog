@@ -64,7 +64,8 @@ const About: React.FunctionComponent = () => (
               <Row className="row">
                 <Column className="flex-column">
                   <img width={560} src={banner} alt={"Dessin réalisé par B.D pour mon départ de Lyon"}/>
-                  <ImgLabel>Dessin réalisé par Benjamin pour mon départ</ImgLabel>
+                  <ImgLabel>Dessin réalisé par <a href="http://bdelande.blogspot.com/">Benjamin</a> pour mon
+                    départ</ImgLabel>
                 </Column>
                 <Column className="flex-column">
                   <Emojify convertShortnames={false} convertUnicode={true} convertAscii={false}>
