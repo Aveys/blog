@@ -305,7 +305,6 @@ const PageTemplate: React.FunctionComponent<PageTemplateProps> = props => {
 
               <PostFullFooter>
                 <AuthorCard author={post.frontmatter.author} postDate={post.frontmatter.date}/>
-                <PostFullFooterRight authorId={post.frontmatter.author.id}/>
               </PostFullFooter>
             </article>
           </div>

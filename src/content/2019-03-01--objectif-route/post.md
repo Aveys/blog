@@ -17,8 +17,7 @@ Mes premières semaines à Montréal seront dédiées à la recherche du véhicu
 :arrow_right:️ **Un cargo van (type Ford Econoline)**
 ![Ford E-250](./ford-e250.jpg)
 
-|    Avantages                                                                                                                                         |    Inconvénients                                                   
-                                                |
+|    Avantages                                                                                                                                         |    Inconvénients                                                   |
 | :------------------------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------: |
 |    Tout l’espace est libre pour faire ce que l’on veut.<br/> Ça peut devenir [un vrai nid douillet](https://www.youtube.com/watch?v=G_nEhOTPUcM)        |    Les cargo vans sont avant tout des outils de travail <br/>donc difficile d’en trouver avec moins de 200 000 km    |
 |    Complétement incognito,<br/> ça ne ressemble pas à un camper van.                                                                                    |    Il faut beaucoup de temps pour aménager un van <br/> et pas mal d’outils (scie, visseuses, …).                      |

@@ -1,9 +1,9 @@
 import * as React from 'react';
-import FloatingMenu from "./FloatingMenu";
-import LocationMap from "./LocationMap";
-import styled from "@emotion/styled";
-import {css} from "emotion";
-import moment from "moment";
+import FloatingMenu from './FloatingMenu';
+import LocationMap from './LocationMap';
+import styled from '@emotion/styled';
+import { css } from 'emotion';
+import moment from 'moment';
 
 const ModalDiv = styled.div`
     width: 
@@ -75,21 +75,23 @@ interface LocationPanelProps {
   updatedAt: object,
   place: string
 }
+
 interface LocationPanelState {
   width: number;
+  toggled: boolean;
 }
 
 class LocationPanel extends React.Component<LocationPanelProps, LocationPanelState> {
   private getRectsInterval: any;
 
-
   constructor(props: Readonly<LocationPanelProps>) {
     super(props);
     this.state = {
-      width: 0
+      width: 0,
+      toggled: false,
     };
     this.getRectsInterval = undefined;
-
+    this.handler = this.handler.bind(this);
   }
 
   formatingDate(): string {
@@ -100,21 +102,27 @@ class LocationPanel extends React.Component<LocationPanelProps, LocationPanelSta
 
   componentDidMount(): void {
     this.getRectsInterval = setInterval(() => {
-      this.setState( state => {
-        const el = document.getElementsByClassName("modal-container")[0];
-        if(el && el !== undefined){
+      this.setState(state => {
+        const el = document.getElementsByClassName('modal-container')[0];
+        if (el && el !== undefined) {
           const width = el.getBoundingClientRect().width;
-          if(width > 1 && width !== state.width){
+          if (width > 1 && width !== state.width) {
             const size = width - 40;
-            return {width: size}
+            return { width: size, toggled: this.state.toggled };
           }
         }
-      })
-    })
+      });
+    });
   }
 
   componentWillUnmount(): void {
     clearInterval(this.getRectsInterval);
+  }
+
+  handler(): void {
+    this.setState(state => {
+      return { width: state.width, toggled: !state.toggled };
+    });
   }
 
   render(): React.ReactNode {
@@ -123,12 +131,13 @@ class LocationPanel extends React.Component<LocationPanelProps, LocationPanelSta
         <ModalDiv className="modal" id="locationPanel">
           <ModalContainerDiv className="modal-container">
             <h3> Je suis actuellement <b>{this.props.name}</b><CloseIcon className="material-icons"><a
-              href="#modal-close" className="cross-close">clear</a></CloseIcon></h3><Divider/>
+              href="#modal-close" className="cross-close" onClick={this.handler}>clear</a></CloseIcon></h3>
+            <Divider/>
             <LocationMap width={this.state.width} height={300} place={this.props.place}/>
             <p><DateMAJ>Mis à jour le {this.formatingDate()}</DateMAJ></p>
           </ModalContainerDiv>
         </ModalDiv>
-        <FloatingMenu/>
+        <FloatingMenu toggled={this.state.toggled} parentToggled={this.handler}/>
       </div>);
   }
 }
