@@ -7,7 +7,7 @@ interface FloatingMenuItemProps {
     href: string
 }
 
-const FloatingMenuIconDiv = styled.div`
+const FloatingMenuIconDiv = styled.a`
     display: inline-block;
 	width: 42px;
 	height: 42px;
@@ -21,7 +21,7 @@ const FloatingMenuIconDiv = styled.div`
 
 const MaterialIconsI = styled.i`
     font-size: 32px;
-	color: #000;
+	color: #e7711b;
 	vertical-align: middle;
 	a {
 	    text-decoration: none;
@@ -38,7 +38,8 @@ class FloatingMenuItem extends React.Component<FloatingMenuItemProps> {
         return (<div
             onClick={this.handleClick.bind(this)}
             className="floating-menu-item">
-            <FloatingMenuIconDiv><MaterialIconsI className="material-icons"><a href={this.props.href}>{this.props.icon}</a></MaterialIconsI></FloatingMenuIconDiv>
+            <FloatingMenuIconDiv href={this.props.href}><MaterialIconsI
+              className="material-icons">{this.props.icon}</MaterialIconsI></FloatingMenuIconDiv>
         </div>);
     }
 }

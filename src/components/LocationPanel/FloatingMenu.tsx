@@ -2,12 +2,9 @@ import * as React from "react";
 import styled from "@emotion/styled";
 import FloatingMenuItem from "./FloatingMenuItem";
 
-interface FloatingMenuState {
-    toggled : boolean
-}
-
 interface FloatingMenuProps {
-
+  toggled: boolean
+  parentToggled: any;
 }
 const StyledFloatingMenu = styled.div`
 	position: absolute;
@@ -20,18 +17,12 @@ const StyledFloatingMenu = styled.div`
 	
 }
 `;
-class FloatingMenu extends React.Component<FloatingMenuProps, FloatingMenuState> {
+
+class FloatingMenu extends React.Component<FloatingMenuProps> {
     constructor(props: FloatingMenuProps) {
         super(props);
-
-        this.state = {
-            toggled: false
-        }
     }
 
-    toggleMenu() {
-        this.setState({toggled: !this.state.toggled});
-    }
 
     render() {
         let buttons = [];
@@ -39,12 +30,12 @@ class FloatingMenu extends React.Component<FloatingMenuProps, FloatingMenuState>
         let icon = "location_on";
         let href = "#modal-close";
 
-        if (this.state.toggled) {
+      if (this.props.toggled) {
             className += " open";
             icon = "clear";
             href = "#locationPanel"
         }
-        buttons.push(<FloatingMenuItem icon={icon} action={this.toggleMenu.bind(this)} href={href} key="m"/>);
+      buttons.push(<FloatingMenuItem icon={icon} action={this.props.parentToggled} href={href} key="m"/>);
 
         return(<StyledFloatingMenu className={className}>
                 {buttons}
