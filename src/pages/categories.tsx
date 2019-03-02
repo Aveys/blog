@@ -29,6 +29,7 @@ const PageTemplate = css`
 `;
 
 const Category = styled.li`
+font-size: 2.3vw;
     text-decoration: none;
     padding-top: 50px;
     padding-bottom: 50px;
@@ -62,6 +63,9 @@ const CategoryDivider = styled.hr`
     box-shadow: none;
     background: none;
 `;
+
+const CategoryTitle = styled.b`
+font-size: 3vw;`;
 
 interface CategorieProps {
   data: {
@@ -109,7 +113,8 @@ const CategoriePage: React.FunctionComponent<CategorieProps> = props => {
                     tag && tag.node.image
                       ? `url('${tag.node.image.childImageSharp.fluid.src}')`
                       : '',
-                }}><Link to={link}><Category><b>{tag.node.id}</b> <CategoryDivider/> {tag.node.description}
+                }}><Link to={link}><Category><CategoryTitle>{tag.node.id}</CategoryTitle>
+                  <CategoryDivider/> {tag.node.description}
                 </Category></Link></div>)
               })}
             </CategoryList>
