@@ -94,6 +94,11 @@ const About: React.FunctionComponent = () => (
                       un 😊) sous forme de récit de ma vie au jour le jour, le tout agrémenté de photos et vidéos. Je ne
                       suis aucunement un expert en montage
                       ou photographie donc ne m'en voulez pas si la qualité laisse à désirer !
+
+                      Si vous voulez commenter mes articles, c'est sur <a href="https://www.facebook.com/Foxtrotteur">la
+                      page Facebook</a> que ça se passe.
+                      J'ouvrirai un autre système si plusieurs personnesse plaignent de ne pas avoir de Facebook ou
+                      de ne pas vouloir l'utiliser.
                     </p>
                     <h2> Contact</h2>
                     <p>
