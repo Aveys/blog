@@ -33,7 +33,8 @@ Après quelques recherches, je tombe sur deux offres intéressantes :
     deuxième bagages gratuitement, le tout pour 475 euros.
 
 C’est le choix de la raison qui l’emporte et c’est le 2 janvier que je réserve
-mon vol Air France.
+mon vol Air France.N'hésitez pas à chercher sur [Secret Flying](https://www.secretflying.com/) si une offre n'est pas 
+disponible lors de vos dates de départ.
 
 ## Logement 🛌
 Ici aussi, je souhaite jouer la carte de l’économie. J’opte pour une chambre
@@ -52,16 +53,16 @@ j’accepte la modification. C'est que pour 17 jours de toute façon.
 
 Je m’en sors donc pour 302 euros pour 17 jours à Montréal.
 
-## Assurance PVT
+## Assurance PVT 📑
 Je n’ai pas encore pris l’assurance spécial PVT, je suis encore entrain de les comparer. Elles se
 valent un peu toutes au niveau des garanties mais j’en retiens
 deux pour l'instant :
 
--   Globe PVT a des garanties plutôt standard mais n’est pas cher pour le Canada
+-   [Globe PVT](https://www.acs-ami.com/fr/part/pvtistes/globe-pvt/) a des garanties plutôt standard mais n’est pas cher pour le Canada
     et surtout ne demande pas de faire remplir à chaque visite médicale un
     formulaire au Médecin.
 
--   GoByAva n’a aucune limite sur les frais médicaux et couvres les bagages tout
+-   [GoByAva](https://www.gobyava.com/plan-sante-working-holidays/) n’a aucune limite sur les frais médicaux et couvres les bagages tout
     au long du PVT. Le prix n'est pas exorbitant en plus.
 
 Il n’y a pas de « meilleure » assurance, seulement une assurance qui correspond
@@ -73,7 +74,7 @@ le moment venu. J’en aurais pour 750 euros environ.
 ## Téléphonie/Internet 📱
 Je vais passer chez Free mobile un peu avant le départ. En effet, l’offre la
 plus cher de l’opérateur inclus appels / SMS et 25go de data par mois au Canada
-et USA pour 20 euros. Combiné ensuite avec l’app [Hushed](https://hushed.com/), on peut avoir
+et USA pour [20 euros](http://mobile.free.fr/fiche-forfait-free.html). Combiné ensuite avec l’app [Hushed](https://hushed.com/), on peut avoir
 un forfait pas cher et un numéro de téléphone canadien (payant mais ça reste
 moins cher que les forfaits sur place qui sont à plus de 70$/mois).
 
@@ -90,12 +91,12 @@ Grand utilisateur de Revolut depuis le tout début, je pense que je vais plutôt
 opter pour N26 pour le PVT pour la principale raison que n26 ne limite pas les
 retraits aux distributeurs sur son offre black. Par contre, pour remplir le compte, ça se passe
 uniquement en virement donc un peu plus lent que Revolut qui fonctionne comme
-des paiements CB. L'offre black de N26 a 10 euros par mois semble donc parfaite pour un début de PVT nomade.
+des paiements CB. L'offre black de [N26](https://n26.com/en-fr/plans) a 10 euros par mois semble donc parfaite pour un début de PVT nomade.
 
 J’ouvrirai un compte bancaire sur place si besoin, je pense notamment pour
 l’achat de la voiture.
 
-# Check-list 
+# Check-list 📋
 Je pense avoir fait le tour des principaux préparatifs. J’éditerai le paragraphe
 assurance quand je l’aurais prise. En attendant, je vous propose ma checklist de
 départ classée par deadline :
