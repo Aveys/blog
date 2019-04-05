@@ -83,6 +83,14 @@ const Footer: React.FunctionComponent = () => {
               Twitter
             </a>
           )}
+          <a
+            href="/rss.xml"
+            title="Rss"
+          >RSS</a>
+          <a
+            href="https://www.instagram.com/fofoxfra/"
+            title="Instagram"
+          >Instagram</a>
         </SiteFooterNav>
       </div>
     </footer>

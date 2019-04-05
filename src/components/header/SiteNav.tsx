@@ -8,6 +8,7 @@ import { SocialLink } from '../../styles/shared';
 import config from '../../website-config';
 import Facebook from '../icons/facebook';
 import Twitter from '../icons/twitter';
+import Instagram from '../icons/instagram';
 import RSS from '../icons/rss';
 import SubscribeModal from '../subsribe/SubscribeOverlay';
 import SiteNavLogo from './SiteNavLogo';
@@ -193,6 +194,11 @@ class SiteNav extends React.Component<SiteNavProps, SiteNaveState> {
               href="/rss.xml"
               title="Rss"
             ><RSS/></a>
+            <a
+              css={SocialLink}
+              href="https://www.instagram.com/fofoxfra/"
+              title="Instagram"
+            ><Instagram/></a>
           </SocialLinks>
           {config.showSubscribe && (
             <SubscribeButton onClick={this.openModal}>Subscribe</SubscribeButton>

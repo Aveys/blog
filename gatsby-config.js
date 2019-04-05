@@ -2,7 +2,7 @@ const path = require('path');
 
 module.exports = {
   siteMetadata: {
-    title: 'Titre temporaire',
+    title: 'Foxtrotteur',
     description: 'Voyage en amérique du nord',
     siteUrl: 'https://foxtrotteur.fr', // full path to blog - no ending slash
   },
@@ -81,7 +81,9 @@ module.exports = {
     'gatsby-transformer-yaml',
     'gatsby-plugin-netlify',
     'gatsby-plugin-netlify-cache',
-    'gatsby-plugin-feed',
+    {
+      resolve: 'gatsby-plugin-feed',
+    },
     {
       resolve: 'gatsby-plugin-postcss',
       options: {

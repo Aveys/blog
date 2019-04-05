@@ -71,6 +71,8 @@ conditions générales. C’est chiant je vous l'accorde, mais ça vaut largemen
 d’exclusions et les garanties détaillées pour ne pas avoir de mauvaise surprises
 le moment venu. J’en aurais pour 750 euros environ.
 
+*Mise à jour du 01/04/19 : J'ai finalement souscrit mon assurance chez GoByAva*
+
 ## Téléphonie/Internet 📱
 Je vais passer chez Free mobile un peu avant le départ. En effet, l’offre la
 plus cher de l’opérateur inclus appels / SMS et 25go de data par mois au Canada
