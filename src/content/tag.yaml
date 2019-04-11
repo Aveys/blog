@@ -1,3 +1,6 @@
 - id: Préparation au départ
   description: Toutes les étapes avant d'arriver au Canada
   image: img/speeches-cover.jpg
+- id: Quebec
+  description: Tous les articles qui se passent au Quebec
+  image: img/quebec-flag.jpg
