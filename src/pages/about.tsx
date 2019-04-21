@@ -71,7 +71,8 @@ const About: React.FunctionComponent = () => (
                   <Emojify convertShortnames={false} convertUnicode={true} convertAscii={false}>
                     <h2>Qui suis-je ?</h2>
                     <p>
-                      Je m'appelle Arthur et je quitte ma ville de Lyon le 7 Avril 2019 pour partir en PVT au Canada
+                      Je m'appelle Arthur et j'ai quitté mon domicile lyonnais le 7 Avril 2019 pour partir en PVT au
+                      Canada
                       pour
                       2 ans (au minimum).
                       J'ai décidé de passer mes premiers mois sur place à faire un grand voyage à travers le Canada et
