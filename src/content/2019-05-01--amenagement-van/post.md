@@ -12,7 +12,7 @@ L’aménagement de mon van repose en 3 « grands » chantiers différents que j
 
 Et j’ai eu bien plus que je n’espérais : Patricia et Guy m’ont apporté idées d’aménagements, outils et coup de main sur tout l’aménagement de mon van. Ils sont formidables et je les remercie du fond du coeur pour tout ce qu’ils m’ont apporté.
 
-### Le lit
+## Le lit
 
 Pour le lit, je voulais absolument partir sur un vrai matelas et non pas acheter des blocs de mousse à découper comme certains le font. Je ne voulais pas perdre du temps à découper les blocs et coudre un tissu autour pour le protéger. J’ai donc décidé de prendre le premier prix en matelas 1 place chez Ikea (en fait, le deuxième prix : le premier était vraiment merdique) et ça m’a donné mes mesures de bases pour le lit : 97x189cm. Sachant que le van fait dans sa zone la plus étroite 120cm de large, c’est un parti pris de ma part de laisser peu d’espace et de privilégier le matelas. 
 
@@ -21,13 +21,13 @@ Ensuite, fabriquer un sommier me semblait obligatoire pour la bonne et simple ra
 Finalement je suis parti sur l’étagère en plastique (censée supporter 65 kg par étage, j’ai commencé un régime au cas où 😊) que j’ai percé et relié avec des risland pour apporter plus de solidité. En 2h, le tour était joué. Bilan confort après la première nuit en extérieur 😉
 PHOTOS
 
-### Le panneau solaire
+## Le panneau solaire
 
 Je voulais être autonome en électricité pour pouvoir charger l’ordinateur portable, le drone, le téléphone, ect ; où que je sois et sans devoir aller dans un Starbucks ou autre. J’ai donc investi dans un équipement complet solaire (panneau, régulateur de charge, batterie, ondulateur). Ça a un certain coup mais je pense que ça me sera bénéfique sur le long terme. Pour le panneau solaire, j’ai opté pour un petit 40w trouvé à prix très intéressant (60 euros avec le régulateur de charge inclus). Vu que c’est un petit panneau solaire, l’idéal est qu’il soit au soleil toute la journée pour réussir à charger un minimum la batterie. Il faut donc le monter sur le toit de la voiture pour qu’il continue à alimenter la batterie lorsque je roule. La solution que j’ai choisie (soufflée par Patricia) est une plaque de bois sur laquelle j’ai posé un cadre autour du panneau solaire et fait un trou pour faire passer le fil. Pour éviter qu’il ne s’envole, j’ai une barre en bois sur l’un des bords avec des écrous manuel pour l’enlever rapidement et l’orienter face au soleil quand je serais à l’arrêt quelques part. Le panneau est maintenu contre le toit de la voiture par des boulons en U autour de mes barres de toit. 
 
 Et voilà, la partie solaire est terminée. Encore une bonne journée de boulot de passée !
 
-### Faire des rideaux
+## Faire des rideaux
 
 Ce n’est pas parce qu’on dort dans une voiture qu’on n’a pas le droit à un peu d’intimité ! Donc il me faut quelque chose pour obturer mes vitres. J’aurais pu me faire des sortes de rideaux collé les vitres avec du velcro mais j’ai préféré prendre l’opportunité de faire d’une pierre deux coups en bouchant les vitres tout en améliorant l’isolation de la voiture.
 
