@@ -12,7 +12,7 @@ Depuis le 1er mai , je parcours la Gaspésie. Le grand voyage a donc commencé !
 
 ## Mais ce n’était pas au programme ?
 
-Pour ceux qui ont lu mon article détaillant le programme de mon road trip se demanderont sûrement ce que je fais ici vu que ce n'était pas du tout au programme. La raison est simple : après avoir discuté de mes plans de voyage vers le labrador avec les hôtes de mon Airbnb à Québec, j'ai vite compris que ce n'était pas une bonne idée. Je suis au minimum un mois trop tôt dans cette région  pour m'embarquer dans une aventure vers le grand nord. Tout est encore enneigé et glacé là-haut (-10°C de prévu le 1er mai). Et puis vu le temps et les températures à Québec (pluie, 3°c), je ne pense pas que j'aurais survécu plusieurs nuits dans ma voiture dans ces conditions.
+Ceux qui ont lu mon article détaillant le programme de mon road trip se demanderont sûrement ce que je fais ici vu que ce n'était pas du tout au programme. La raison est simple : après avoir discuté de mes plans de voyage vers le labrador avec les hôtes de mon Airbnb à Québec, j'ai vite compris que ce n'était pas une bonne idée. Je suis au minimum un mois trop tôt dans cette région  pour m'embarquer dans une aventure vers le grand nord. Tout est encore enneigé et glacé là-haut (-10°C de prévu le 1er mai). Et puis vu le temps et les températures à Québec (pluie, 3°c), je ne pense pas que j'aurais survécu plusieurs nuits dans ma voiture dans ces conditions.
 
 Il fallait trouver une route alternative et j'ai donc choisi de remplacer le mois Labrador - Terre Neuve par l'exploration des provinces maritimes du Canada (Nouveau-Brunswick, Nouvelle écosse, Ile du Prince Edouard). Première étape pour rejoindre toutes ces destinations : la Gaspésie !
 
