@@ -4,3 +4,6 @@
 - id: Quebec
   description: Tous les articles qui se passent au Quebec
   image: img/quebec-flag.jpg
+- id: Nouveau-Brunswick
+  description: Tous les articles qui se passent au Nouveau-Brunswick
+  image: img/nv-brunswick.jpg
