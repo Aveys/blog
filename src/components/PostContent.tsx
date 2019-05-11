@@ -394,6 +394,9 @@ export const PostFullContent = styled.section`
       display: none;
     }
   }
+  p{
+  text-align: justify;
+  }
 `;
 
 const renderAst = new rehypeReact({

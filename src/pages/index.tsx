@@ -1,6 +1,7 @@
-import {graphql} from 'gatsby';
+import { graphql, Link } from 'gatsby';
 import * as React from 'react';
 import {css} from '@emotion/core';
+import styled from '@emotion/styled';
 import Helmet from 'react-helmet';
 
 import Footer from '../components/Footer';
@@ -25,6 +26,23 @@ import {PageContext} from '../templates/post';
 // @ts-ignore
 import {LocationTemplate} from '../templates/location';
 import LocationPanel from "../components/LocationPanel/LocationPanel";
+
+const MoreArticles = styled.div`
+  text-align: center;
+  margin-bottom: 40px;
+  background-color: rgb(155, 155, 155);
+  color:#eae8e7;
+  margin-left:20%;
+  margin-right: 20%;
+  padding-top:20px;
+  padding-bottom:20px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: rgba(159, 160, 159, 0.58) 2px 6px 6px 0px;
+  a{
+    color: #d25d24;
+  }
+`;
 
 const HomePosts = css`
   @media (min-width: 795px) {
@@ -166,6 +184,8 @@ const IndexPage: React.FunctionComponent<IndexProps> = props => {
                 );
               })}
             </div>
+            <MoreArticles>Les anciens articles sont disponibles par <Link to="/categories">catégories</Link> ou sur
+              la <Link to="/timeline">timeline</Link></MoreArticles>
           </div>
         </main>
         <LocationPanel name={props.data.allLocationYaml.edges[0].node.name}

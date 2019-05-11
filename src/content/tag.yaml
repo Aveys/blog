@@ -7,3 +7,6 @@
 - id: Nouveau-Brunswick
   description: Tous les articles qui se passent au Nouveau-Brunswick
   image: img/nv-brunswick.jpg
+- id: Nouvelle-Ecosse
+  description: Tous les articles qui se passent en Nouvelle-Ecosse
+  image: img/nv-scotia.jpg
