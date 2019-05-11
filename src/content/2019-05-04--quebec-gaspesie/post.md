@@ -17,7 +17,7 @@ Ceux qui ont lu mon article détaillant le programme de mon road trip se demande
 Il fallait trouver une route alternative et j'ai donc choisi de remplacer le mois Labrador - Terre Neuve par l'exploration des provinces maritimes du Canada (Nouveau-Brunswick, Nouvelle écosse, Ile du Prince Edouard). Première étape pour rejoindre toutes ces destinations : la Gaspésie !
 
 ## Québec
-**1er mai 2019**
+**1er mai 2019**)
 
 Juste avant de prendre la route, j'ai pris une matinée pour aller visiter la ville de Québec.
  Ma dernière visite datait de 2015 et j’ai repris plaisir à parcourir cette magnifique ville. 
