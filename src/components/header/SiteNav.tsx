@@ -161,6 +161,9 @@ class SiteNav extends React.Component<SiteNavProps, SiteNaveState> {
               <Link to="/timeline">Timeline</Link>
             </li>
             <li role="menuitem">
+              <a href="https://photos.app.goo.gl/5TuQopau9Qvui8hU7">Photos</a>
+            </li>
+            <li role="menuitem">
               <Link to="/about">A propos</Link>
             </li>
           </ul>
