@@ -23,7 +23,9 @@ J’ai profité de cette halte dans ce petit village pour aller me régaler d’
 
 Je finirai la journée sur une petite marche le long d’un ancien chemin de fer juste à coté de la maison du brasseur. Dans la nuit, je prendrai aussi une chambre dans un hôtel dans le centre de Halifax avec un parking gratuit, ne voulant pas en payer un hors de prix ou devoir entrer et sortir de la ville pour visiter. 
 ![balade](./balade.jpg)
+
 **Jeudi 9 Mai**
+
 J’arrive donc finalement vers 11h à l’hôtel où je peux laisser la voiture et commencer à me balader. Halifax est une la plus grande agglomération des provinces maritimes. C’est une ville principalement portuaire (Seul port d’Amérique du Nord qui peut accueillir des navires de croisières directement en centre-ville) mais qui accueille aussi beaucoup d’institutions fédérale. C’était surtout par le passé, la porte d’entrée des immigrants sur le territoire canadien, l’équivalent d’Elis Island pour les Etats-Unis. C’est ainsi qu’on retrouve le centre fédérale de tous les programmes canadien d’immigration (IRC) dans cette ville. C’est une ville qui a fait l’objet de plusieurs batailles entre les français et les anglais et dont le parlement est à la source du « Grand Dérangement » acadien.
 
 J’ai commencé par me balader autour du Fort d’Halifax. Je n’avais pas envie de payer les droits d’entrée, donc je me suis contenté de tourner autour. 
@@ -48,6 +50,7 @@ Sur le chemin du retour, je m’arrêterai à la brasserie en question pour dég
 Et voilà qui conclue ma visite rapide d’Halifax. C’est une petite ville très sympa qui se découvre en une journée. J’y ai en tout cas passé un très bon moment.
 
 **Vendredi 10 Mai**
+
 Je me lève tôt ce matin dans le but d'aller voir Peggy's cove, l'un des plus beau petit village de pécheur du coin. C'est un village installé directement sur la roche du littoral. C'est trés touristique mais a 8h30 du matin, bah y'as personne. c'est trés joli mais pas de quoi rester plus d'une heure...
 
 ![Peggy's cove](./peggy1.jpg)
