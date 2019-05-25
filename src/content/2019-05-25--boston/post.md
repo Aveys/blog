@@ -11,11 +11,11 @@ draft: false
 ---
 Boston, berceau de la révolution américaine
 Lundi 13 mai 2019
-J’arrive aux alentours de 19h dans la périphérie de Boston après quelques bouchons. Je me gare sur le grand parking d’un centre commercial Target (l’équivalent de nos Monoprix) sous une pluie torrentielle. Ce parking a la particularité d’être juste à côté d’un parking-relais du métro de Boston (Station Wellington) qui ne coute pratiquement rien (9$ les 24h). Plutôt pratique pour aller visiter le centre-ville 😉.
+J’arrive aux alentours de 19h dans la périphérie de Boston après quelques bouchons. Je me gare sur le grand parking d’un centre commercial Target (l’équivalent de nos Monoprix) sous une pluie torrentielle. Ce parking a la particularité d’être juste à côté d’un parking-relais du métro de Boston (Station Wellington) qui ne coûte pratiquement rien (9$ les 24h). Plutôt pratique pour aller visiter le centre-ville 😉.
 
 **Mardi 14 Mai 2019**
 
-La nuit sera plutôt tranquille, la pluie se calmant en milieu de nuit ; si on oublie le camion qui s’est aussi garé ici pour la nuit et qui allume régulièrement son moteur pour chauffer son habitacle. Réveillé à 6h00 du matin, j’arrive dans la station de métro une demie-heure plus tard, prêt à partir visiter la ville. Ils utilisent pour leur métro un système de carte porte-monnaie (comme les Suica japonaises ou les OysterCard londonienne) mais les touristes de passage peuvent juste acheter une carte jetable sur laquelle il est possible de mettre jusqu’à 15$ (4 trajets).
+La nuit sera plutôt tranquille, la pluie se calmant en milieu de nuit ; si on oublie le camion qui s’est aussi garé ici pour la nuit et qui allume régulièrement son moteur pour chauffer son habitacle. Réveillé à 6h00 du matin, j’arrive dans la station de métro une demie-heure plus tard, prêt à partir visiter la ville. Ils utilisent pour leur métro un système de carte porte-monnaie (comme les Suica japonaises ou les OysterCard londoniennes) mais les touristes de passage peuvent juste acheter une carte jetable sur laquelle il est possible de mettre jusqu’à 15$ (4 trajets).
 
 Je me retrouve donc en plein cœur de Boston à 7h, sous une pluie fine qui me trempe complètement en moins de 10 minutes. Mais ce n’est pas ça qui va m’arrêter ! Je commence par me rendre au Boston Commons, le plus vieux parc de la ville. C’est aussi le point de départ du Freedom Trail, chemin qui serpente dans la ville en passant par tous les bâtiments historiques liés aux prémices de la révolution américaine. Il faut environ 2-3h pour le faire de bout en bout.
 
@@ -37,7 +37,7 @@ Premier constat : C’est une ville magnifique (plus que sur Fallout 4 en tout c
 
 ![Bunker hill](./bunkerhill.jpg)
 
-Le chemin se termine de l’autre côté de la rivière sur la colline de Bunker Hill, lieu de la première grande bataille des patriotes (qu’ils ont perdus d’ailleurs, mais en ayant infligé de lourdes pertes aux anglais). Je retourne ensuite en centre-ville et je décide de m’arrêter un peu pour me sécher ainsi que pour manger un bout. Je voulais manger dans le Quincy Market mais c’est blindé : Plusieurs cars de touristes chinois sont passés par là et ils ont pris toutes les places disponibles avec le même plat : du homard. Sur les conseils du guide du routard, je me retrouve dans le Boston Public Market : une grande halle avec des producteurs locaux et des stands de nourriture qui mettent en valeur tous les produits. Et ce n’est vraiment pas cher ! Je me régale d’une pizza bagel (un bagel sur lequel on met de la garniture de pizza et on met au four) et un bagel au saumon fumé à la paille. Un régal !
+Le chemin se termine de l’autre côté de la rivière sur la colline de Bunker Hill, lieu de la première grande bataille des patriotes (qu’ils ont perdu d’ailleurs, mais en ayant infligé de lourdes pertes aux anglais). Je retourne ensuite en centre-ville et je décide de m’arrêter un peu pour me sécher ainsi que pour manger un bout. Je voulais manger dans le Quincy Market mais c’est blindé : Plusieurs cars de touristes chinois sont passés par là et ils ont pris toutes les places disponibles avec le même plat : du homard. Sur les conseils du guide du routard, je me retrouve dans le Boston Public Market : une grande halle avec des producteurs locaux et des stands de nourriture qui mettent en valeur tous les produits. Et ce n’est vraiment pas cher ! Je me régale d’une pizza bagel (un bagel sur lequel on met de la garniture de pizza et on met au four) et un bagel au saumon fumé à la paille. Un régal !
 
 ![Bagel](./bagel.jpg)
 
@@ -59,7 +59,7 @@ Je retourne ensuite sur le parking du métro pour y passer la nuit (aucun signe 
 
 **Mercredi 15 Mai 2019**
 
-Je pars cette fois-ci en direction de la ville de Cambridge un peu plus au nord. C’est la ville qui accueille deux des plus grandes universités du monde : Harvard et le MIT. Il suffit de 40 min de métro avec un changement de ligne pour arriver en plein cœur du campus d’Harvard, vieux de plus de 300 ans. Harvard, c’est près de 400 bâtiments, sa propre force de police et pompiers, le tout organisé autour d’Harvard Yard : un magnifique parc accueillant les logements des étudiants. Le cadre de vie est fantastique, ça doit être sympa d’étudier ici (enfin bon 40.000€ les frais de scolarité annuel sans compter le logement, les repas, …. Ça pique !).
+Je pars cette fois-ci en direction de la ville de Cambridge un peu plus au nord. C’est la ville qui accueille deux des plus grandes universités du monde : Harvard et le MIT. Il suffit de 40 min de métro avec un changement de ligne pour arriver en plein cœur du campus d’Harvard, vieux de plus de 300 ans. Harvard, c’est près de 400 bâtiments, sa propre force de police et pompiers, le tout organisé autour d’Harvard Yard : un magnifique parc accueillant les logements des étudiants. Le cadre de vie est fantastique, ça doit être sympa d’étudier ici (enfin bon 40.000€ les frais de scolarité annuels sans compter le logement, les repas, …. Ça pique !).
 
 ![Harvard](./harvard1.jpg)
 ![Harvard](./harvard2.jpg)
