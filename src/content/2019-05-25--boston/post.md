@@ -3,7 +3,7 @@ layout: post
 title: "Boston, berceau de la révolution américaine"
 image: ./cover.jpg
 author: Arthur
-date: 2019-05-23T09:00:00.000Z
+date: 2019-05-25T09:00:00.000Z
 tags: 
   - Massachusetts
   - USA
