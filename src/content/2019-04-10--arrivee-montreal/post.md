@@ -6,6 +6,7 @@ author: Arthur
 date: 2019-04-11T09:00:00.000Z
 tags: 
   - Quebec
+  - Canada
 draft: false
 ---
 

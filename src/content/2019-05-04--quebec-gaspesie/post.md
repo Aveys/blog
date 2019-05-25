@@ -6,6 +6,7 @@ author: Arthur
 date: 2019-05-06T09:00:00.000Z
 tags: 
   - Quebec
+  - Canada
 draft: false
 ---
 Depuis le 1er mai , je parcours la Gaspésie. Le grand voyage a donc commencé !

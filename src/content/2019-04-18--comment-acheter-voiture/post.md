@@ -6,6 +6,7 @@ author: Arthur
 date: 2019-04-18T09:00:00.000Z
 tags: 
   - Quebec
+  - Canada
 draft: false
 ---
 Ça fait donc un peu plus d’une semaine que j’ai trouvé mon van pour mon road trip. Une semaine parsemée de procédures administratives diverses que je vais donc vous détailler dans le cas d’un achat auprès un vendeur professionnel.

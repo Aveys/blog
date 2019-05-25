@@ -6,6 +6,7 @@ author: Arthur
 date: 2019-05-01T09:00:00.000Z
 tags: 
   - Quebec
+  - Canada
 draft: false
 ---
 L’aménagement de mon van repose en 3 « grands » chantiers différents que je vais vous détailler. La plupart de ces travaux demandent de la place et pas mal d’outils. Or c’est tout ce que je n’avais pas à Montréal. J’ai donc décidé de partir sur la ville de Québec dans un airbnb chez l’habitant en espérant pouvoir emprunter quelques outils. 

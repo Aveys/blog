@@ -6,6 +6,7 @@ author: Arthur
 date: 2019-05-11T09:00:00.000Z
 tags: 
   - Nouvelle-Ecosse
+  - Canada
 draft: false
 ---
 **Lundi 6 Mai**
