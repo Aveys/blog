@@ -2,17 +2,23 @@
   description: Toutes les étapes avant d'arriver au Canada
   image: img/speeches-cover.jpg
 - id: Quebec
-  description: Tous les articles qui se passent au Quebec
+  description: Tous les articles qui se passent au Quebec, Canada
   image: img/quebec-flag.jpg
+- id: Canada
+  description: Tous les articles qui se passent au Canada
+  image: img/Canada_Flag.jpg
 - id: Nouveau-Brunswick
-  description: Tous les articles qui se passent au Nouveau-Brunswick
+  description: Tous les articles qui se passent au Nouveau-Brunswick, Canada
   image: img/nv-brunswick.jpg
 - id: Nouvelle-Ecosse
-  description: Tous les articles qui se passent en Nouvelle-Ecosse
+  description: Tous les articles qui se passent en Nouvelle-Ecosse, Canada
   image: img/nv-scotia.jpg
 - id: Maine
   description: Tous les articles qui se passent au Maine, Etats-Unis
   image: img/maine.jpg
+- id: Massachusetts
+  description: Tous les articles qui se passent au Maine, Etats-Unis
+  image: img/massachusetts.jpg
 - id: USA
   description: Tous les articles qui se passent aux Etats-Unis
   image: img/drapeau-usa.jpg

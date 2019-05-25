@@ -6,6 +6,7 @@ author: Arthur
 date: 2019-05-08T09:00:00.000Z
 tags: 
   - Nouveau-Brunswick
+  - Canada
 draft: false
 ---
 
