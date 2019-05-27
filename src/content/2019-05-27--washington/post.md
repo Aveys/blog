@@ -67,7 +67,6 @@ Une fois le musée finis, on enchaine sur un deuxième : le musée d’histoire 
 ![Natural history museum](./nat2.jpg)
 ![Natural history museum](./nat3.jpg)
 ![Natural history museum](./nat4.jpg)
-![Natural history museum](./nat5.jpg)
 ![Natural history museum](./nat6.jpg)
 ![Natural history museum](./nat7.jpg)
 
