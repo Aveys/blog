@@ -14,17 +14,17 @@ Washington, capitale des Etats-Unis d’Amérique
 
 La nuit a été horrible. Toute la nuit, des camions sont entrés et sortis du truck stop en faisant un beau vacarme, mais pas autant que ceux qui roulaient sur l’interstate. Levé à 5h du matin, je pars à 6h en direction de Philadelphie (plus exactement Wilmington dans le Delaware) pour revoir Hannah, (Ex/Future) professeure d’anglais à l’université de Lyon 2, rencontrée grâce à Reddit.
 
-Le GPS m’a indiqué 4h de route mais je suis arrivé vers 8h dans la banlieue de New York, en plein Rush Hour. Ajouté aux bouchons rencontrés en arrivant à Philadelphie, c’est 2 heures de perdus dans le trafic finalement. J’arrive pile pour 12h et suit accueilli par Hannah et sa famille.
+Le GPS m’a indiqué 4h de route mais je suis arrivé vers 8h dans la banlieue de New York, en plein Rush Hour. Ajoutées aux bouchons rencontrés en arrivant à Philadelphie, c’est 2 heures perdues dans le trafic finalement. J’arrive pile pour 12h et suis accueilli par Hannah et sa famille.
 
-Ça sera finalement deux jours de repos plutôt salvateur après 15 jours non-stop sur les routes. Déjà 6000km de parcourus environs. Au programme : visite des environs, réparation d’un clignotant sur ma voiture, et shopping. D’ailleurs si vous passez dans le coin du Delaware, un petit conseil : faites tous vos gros achats (vêtement, high-tech, …) dans cet état car il n’y a tout simplement pas de taxes ! C’est un petit paradis fiscal au sein du pays 😊.
+Ça sera finalement deux jours de repos plutôt salvateur après 15 jours non-stop sur les routes. Déjà 6000km parcourus. Au programme : visite des environs, réparation d’un clignotant sur ma voiture, et shopping. D’ailleurs si vous passez dans le coin du Delaware, un petit conseil : faites tous vos gros achats (vêtement, high-tech, …) dans cet état car il n’y a tout simplement pas de taxes ! C’est un petit paradis fiscal au sein du pays 😊.
 
 **Samedi 18 Mai**
 
-Après une bonne grasse matinée, on prend la route en direction de Washington. Je dis On, parce que Hannah m’accompagne pour ceux deux jours à visiter la capitale. Je ne visiterai pas New-York (déjà fait par le passé et je n'ai pas envie de conduire dans cette ville), ni Philadelphie (par manque de temps).
+Après une bonne grasse matinée, on prend la route en direction de Washington. Je dis On, parce qu'Hannah m’accompagne pour ces deux jours à visiter la capitale. Je ne visiterai pas New-York (déjà fait par le passé et je n'ai pas envie de conduire dans cette ville), ni Philadelphie (par manque de temps).
 
-On passe avant de partir, prendre un petit déjeuner au Dunkin’ Donuts de Wilmington. On arrive 2h30 plus tard au Airbnb et il n’est plutôt pas terrible. Au moins il n’était pas cher. On comprend aussi le stratagème de l’hôte : il supprimer l’annonce dès qu’une réservation est faite et la crée à nouveau pour éviter les commentaires sur ses annonces.
+On passe, avant de partir, prendre un petit déjeuner au Dunkin’ Donuts de Wilmington. On arrive 2h30 plus tard au Airbnb et il n’est plutôt pas terrible. Au moins il n’était pas cher. On comprend aussi le stratagème de l’hôte : il supprime l’annonce dès qu’une réservation est faite puis la remet en ligne pour éviter les commentaires négatifs sur sa location.
 
-Au moins, c’était bien climatisé parce que dehors, c’est 32°C et un bon taux d’humidité qui nous attends. On a d’ailleurs pu se rendre compte que la climatisation de ma voiture était complétement KO. Je vais devoir la réparer rapidement avant que je ne descende plus au sud du pays. Sans plus tarder, on se rend sur le National Mall, le lieux qui regroupe tous les édifices fédéraux, les monuments et surtout musées Smithsonian de Washington. C’est une immense place qui s’étend sur plus de 3km entre le monument et le U.S Capitol (leur sénat en gros). On arrive sur les coups de 17h et on fait une belle balade en visitant les mémoriaux disséminés autour du national mall.
+Au moins, c’était bien climatisé parce que dehors, c’est 32°C et un bon taux d’humidité qui nous attend. On a d’ailleurs pu se rendre compte que la climatisation de ma voiture était complétement KO. Je vais devoir la réparer rapidement avant que je ne descende plus au sud du pays. Sans plus tarder, on se rend sur le National Mall, le lieux qui regroupe tous les édifices fédéraux, les monuments et surtout musées Smithsonian de Washington. C’est une immense place qui s’étend sur plus de 3km entre le monument et le U.S Capitol (leur sénat en gros). On arrive sur les coups de 17h et on fait une belle balade en visitant les mémoriaux disséminés autour du national mall.
 
 ![Le national Mall](./mall1.jpg)
 ![Le national Mall](./mall2.jpg)
@@ -51,7 +51,7 @@ On va ensuite manger un bon burger dans une [chaine locale](https://www.goodstuf
 
 **Dimanche 19 Mai**
 
-Aujourd’hui, c’est visites de musées ! Je vais pouvoir enfin visiter l’un des musées qui me fait le plus envie au monde : Le musée de l’air et de l’espace. On retrouve dans ce musée une énorme collection : un LEM (module d’atterrissage lunaire de la mission Apollo) non utilisé, le spirit of st louis (première traversée de l’atlantique), le premier avion des frères Wright, …. 
+Aujourd’hui, c’est visite de musées ! Je vais pouvoir enfin visiter l’un des musées qui me fait le plus envie au monde : Le musée de l’air et de l’espace. On retrouve dans ce musée une énorme collection : un LEM (module d’atterrissage lunaire de la mission Apollo) non utilisé, le spirit of st louis (première traversée de l’atlantique), le premier avion des frères Wright, …. 
 
 ![Air & space museum](./air1.jpg)
 ![Air & space museum](./air2.jpg)
@@ -59,9 +59,9 @@ Aujourd’hui, c’est visites de musées ! Je vais pouvoir enfin visiter l’un
 ![Air & space museum](./air4.jpg)
 ![Air & space museum](./air5.jpg)
 
-C’est en plus un musée ludique où l’on apprend aux enfants comment vole un avion vie de multiples expériences bien marrantes. En revanche une aile du musée est en rénovation et je ne pourrais pas voir les pièces qui était de l’autre côté ☹. Je découvre surtout l’existence d’un deuxième musée air & space, juste à côté de l’aéroport de Washington. C’est la que les plus grandes pièces sont entreposées dans un gigantesque hangar. Rendez-vous pris le lendemain avant de retourner au Delaware !
+C’est en plus un musée ludique où l’on apprend aux enfants comment vole un avion, et on peut vivre de multiples expériences bien marrantes. En revanche une aile du musée est en rénovation et je ne pourrais pas voir les pièces qui étaient de l’autre côté ☹. Je découvre surtout l’existence d’un deuxième musée air & space, juste à côté de l’aéroport de Washington. C’est la que les plus grandes pièces sont entreposées dans un gigantesque hangar. Rendez-vous pris le lendemain avant de retourner au Delaware !
 
-Une fois le musée finis, on enchaine sur un deuxième : le musée d’histoire naturelle. Juste après avoir attrapé un sandwich au falafels auprès des nombreux Food trucks sur le mall.  Ce musée est tout aussi grand que celui de l’air et de l’espace avec des collections sur les pierres précieuse (on y retrouve ainsi le diamant Hope, le plus gros du monde), des animaux empaillé, une exposition sur les épidémies, …. 
+Une fois le musée terminé, on enchaine sur un deuxième : le musée d’histoire naturelle. Juste après avoir acheté un sandwich au falafels auprès d'un des nombreux Food trucks sur le mall.  Ce musée est tout aussi grand que celui de l’air et de l’espace avec des collections sur les pierres précieuses (on y retrouve ainsi le diamant Hope, le plus gros du monde), des animaux empaillés, une exposition sur les épidémies, …. 
 
 ![Natural history museum](./nat1.jpg)
 ![Natural history museum](./nat2.jpg)
