@@ -8,8 +8,6 @@ tags:
   - USA
 draft: false
 ---
-Washington, capitale des Etats-Unis d’Amérique
-
 **Jeudi 16 Mai 2019**
 
 La nuit a été horrible. Toute la nuit, des camions sont entrés et sortis du truck stop en faisant un beau vacarme, mais pas autant que ceux qui roulaient sur l’interstate. Levé à 5h du matin, je pars à 6h en direction de Philadelphie (plus exactement Wilmington dans le Delaware) pour revoir Hannah, (Ex/Future) professeure d’anglais à l’université de Lyon 2, rencontrée grâce à Reddit.

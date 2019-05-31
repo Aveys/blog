@@ -9,8 +9,8 @@ tags:
   - USA
 draft: false
 ---
-Boston, berceau de la révolution américaine
-Lundi 13 mai 2019
+**Lundi 13 mai 2019**
+
 J’arrive aux alentours de 19h dans la périphérie de Boston après quelques bouchons. Je me gare sur le grand parking d’un centre commercial Target (l’équivalent de nos Monoprix) sous une pluie torrentielle. Ce parking a la particularité d’être juste à côté d’un parking-relais du métro de Boston (Station Wellington) qui ne coûte pratiquement rien (9$ les 24h). Plutôt pratique pour aller visiter le centre-ville 😉.
 
 **Mardi 14 Mai 2019**

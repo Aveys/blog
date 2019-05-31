@@ -11,7 +11,6 @@ draft: false
 ---
 **Dimanche 12 Mai 2019**
 
-
 Après avoir quitté le parc de Fundy, je me suis arrêté dans la petite ville de Sussex pour faire une lessive. Une fois les affaires propres, je me suis dirigé vers la frontière américaine. 
 
 Je vais donc passer par le point d’entrée de la ville de Calais dans le Maine où je resterais bloqué durant 2h.
