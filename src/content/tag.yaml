@@ -17,7 +17,10 @@
   description: Tous les articles qui se passent au Maine, Etats-Unis
   image: img/maine.jpg
 - id: Massachusetts
-  description: Tous les articles qui se passent au Maine, Etats-Unis
+  description: Tous les articles qui se passent au Massachusetts, Etats-Unis
+  image: img/massachusetts.jpg
+- id: Virginie
+  description: Tous les articles qui se passent en Virginie, Etats-Unis
   image: img/massachusetts.jpg
 - id: USA
   description: Tous les articles qui se passent aux Etats-Unis
