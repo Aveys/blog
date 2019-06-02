@@ -18,6 +18,7 @@ En 31 jours, j’ai :
 * Parcouru 9246 km (5745 Miles) en voiture
 * Remplis mon réservoir d’essence un quinzaine de fois pour un total 820€
 * Marché un peu moins de 50km de randonnées
+* Je pense avoir dépensé un peu plus de la moitié de mon budget (soit 8000 euros sur 15k, voiture incluse)
 * J’ai dormi 1 fois sur 2 sans payer mais cette statistique s’effondre depuis que je suis parti de Washington à cause des températures.
 * J’ai dormi dans ma voiture sous diverses températures : entre 2°C (Gaspésie) et 26°C au plus froid de la nuit (Sparta, Tennessee)
 * Dépensé 170 $ de réparation sur la voiture.
