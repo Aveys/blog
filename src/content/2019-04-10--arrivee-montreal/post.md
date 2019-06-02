@@ -10,8 +10,6 @@ tags:
 draft: false
 ---
 
-Enfin à Montréal !
-
 ### _Dimanche 7 Avril 2019_
 
 Voilà, dimanche, c’était l’heure du départ. Rendez-vous à l’aéroport de Lyon à 8h pour rejoindre Paris 
