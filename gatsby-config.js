@@ -60,7 +60,7 @@ module.exports = {
           {
             resolve: 'gatsby-remark-images',
             options: {
-              maxWidth: 1170,
+              maxWidth: 650,
               quality: 50,
               withWebp: true,
             },
