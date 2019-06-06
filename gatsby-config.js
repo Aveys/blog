@@ -62,7 +62,6 @@ module.exports = {
             options: {
               maxWidth: 650,
               quality: 50,
-              withWebp: true,
             },
           },
         ],
