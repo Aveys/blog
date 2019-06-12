@@ -50,4 +50,4 @@ jobs:
       - gatsby-build
       - run:
           name: Netlify Deploy
-          command: ./node_modules/.bin/netlify deploy --prod --dir=public
+          command: NETLIFY_AUTH_TOKEN=87901dd9888e64dcf8c6ed29e758d7ed3354df049f818adaa721e8f720b419fe ./node_modules/.bin/netlify deploy --prod --dir=public
