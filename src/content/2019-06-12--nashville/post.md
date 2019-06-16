@@ -36,7 +36,7 @@ Dans la soirée, j’irai écouter super groupe de reprise dans un bar rock () p
 ![Nashville la nuit](./night2.jpg)
 
 
-**Mardi 27 Mai 2019**
+**Mardi 28 Mai 2019**
 
 En journée, c’est un peu mort Nashville alors je reste à l’auberge pour profiter de sa climatisation salvatrice. Je rencontre un Saoudien qui habite en Alabama depuis plus d’un an et qui est en thèse là-bas. On sympatise, discute de bière et musique. On décide de passer la soirée ensemble à partir boire des bières dans un micro-brasserie du coin, acheter des donuts, manger des ramens et aller écouter du Blues en ville. Super rencontre !
 
@@ -44,7 +44,7 @@ En journée, c’est un peu mort Nashville alors je reste à l’auberge pour pr
 ![Soirée à nashville](./party2.jpg)
 ![Soirée à nashville](./party3.jpg)
 
-**Mercredi 28 Mai 2019**
+**Mercredi 29 Mai 2019**
 
 Je reprends la route en direction du Mississipi  et laisse derrière moi Nashville. J’ai adoré l’ambiance de la ville à la nuit tombée. Si vous aimez la musique, c’est une ville où il faut absolument s’arrêter. De plus, je n’y suis resté qu’en milieu de semaine, ça doit être encore plus fort le week-end. Je reviendrai, c'est sûr 😊 .
 

@@ -21,10 +21,13 @@
   image: img/massachusetts.jpg
 - id: Virginie
   description: Tous les articles qui se passent en Virginie, Etats-Unis
-  image: img/massachusetts.jpg
+  image: img/drapeau-usa.jpg
 - id: USA
   description: Tous les articles qui se passent aux Etats-Unis
   image: img/drapeau-usa.jpg
 - id: Tennessee
   description: Tous les articles qui se passent au Tennessee, Etats-Unis
+  image: img/drapeau-usa.jpg
+- id: Mississippi
+  description: Tous les articles qui se passent au Mississippi, Etats-Unis
   image: img/drapeau-usa.jpg
