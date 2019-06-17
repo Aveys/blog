@@ -12,9 +12,9 @@ draft: false
 
 **Mercredi 29 Mai 2019**
 
-Je décide de ne pas m’arrêter à Memphis, autre ville connu et réputé pour la musique. Il aurait encore fallu y passer la nuit et j’ai déjà réservé mon auberge de jeunesse à la Nouvelle-Orléans pour le jeudi. Il reste de la route et je compte bien en faire la moitié dans la journée ! 
+Je décide de ne pas m’arrêter à Memphis, autre ville connue et réputée pour la musique. Il aurait encore fallu y passer la nuit et j’ai déjà réservé mon auberge de jeunesse à la Nouvelle-Orléans pour le jeudi. Il reste de la route et je compte bien en faire la moitié dans la journée ! 
 
-Une fois passé Memphis, je me retrouve sur la route US-61 : la route du blues. Elle doit cette réputation au fait que de nombreux Bluesman (Robert Johnson, B.B King, …) sont nés dans cette région pauvre et agricole. On trouve aussi le Crossroad à Clarksdale mais je vais y venir ! 
+Une fois passée Memphis, je me retrouve sur la route US-61 : la route du blues. Elle doit cette réputation au fait que de nombreux Bluesman (Robert Johnson, B.B King, …) sont nés dans cette région pauvre et agricole. On trouve aussi le Crossroad à Clarksdale mais je vais y venir ! 
 
 Je passe d’abord au Blues Visitor Center de Tunica. Ce qui ressemble tout d’abord à un gift shop, est en fait un musée. Et il est plutôt bien ! Je passe une heure et demie à suivre l’histoire de la région et comment elle est intimement liée à celle du blues.
 
