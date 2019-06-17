@@ -31,3 +31,6 @@
 - id: Mississippi
   description: Tous les articles qui se passent au Mississippi, Etats-Unis
   image: img/drapeau-usa.jpg
+- id: Louisiane
+  description: Tous les articles qui se passent en Lousiane, Etats-Unis
+  image: img/drapeau-usa.jpg
