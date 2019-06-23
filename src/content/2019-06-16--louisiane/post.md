@@ -34,7 +34,7 @@ Revenons-en à la visite. Je me dirige à pied vers le french quarter (sous 34°
 
 On retrouve des mots français un peu de partout et on se rend compte que cette ville c’est avant tout un mélange entre la culture cadienne (Des acadiens déportés), créole et anglaise. Et la musique ! La musique est omniprésente dans la ville à travers les Brass Band qu’on peut voir déambuler en fin de journée ou les concerts dans les bars de Bourbon St ou Frenchmen St. D’ailleurs, on sent que c’est le sud : tout est à la cool et c’est l’une des rares villes américaines où avoir une bière à la main en ville est autorisé.
 
-J'en profite aussi pour goûter aux spécialités locale : Je commande un catfish Po-Boy. C’est un pain blanc dans lequel on met de la salade, des tomates et un morceaux de poisson-chat pané avec un mayonnaise épicée. 
+J'en profite aussi pour goûter aux spécialités locale : Je commande un catfish Po-Boy. C’est un pain blanc dans lequel on met de la salade, des tomates et un morceaux de poisson-chat pané avec une mayonnaise épicée. 
 
 ![PoBoy](./poboy.jpg)
 
@@ -73,11 +73,11 @@ Je m’arrête ensuite manger du boudin à Lafayette, spécialité cajun. C'etai
 
 ![Boudin](./boudin.jpg)
 
-Je file ensuite dans un Airbnb pour y passer la nuit. Une fois arrivé, je frappe à la porte… personne ne répond. J’ai le code de la porte alors j’entre mais je suis certain que l’hôte est présent dans les lieux alors je me mets dans le canapé et sors mon ordinateur en attendant. On peut dire qu’elle a eu une bonne surprise quand elle est sortie de sa chambre 😅. En fait, elle dormait et ne m’a donc pas entendue. Elle est super sympa, bien qu’un peu excentrique et la maison est vraiment hyper confortable. Un super choix pour passer du temps à Lafayette !
+Je file ensuite dans un Airbnb pour y passer la nuit. Une fois arrivé, je frappe à la porte… personne ne répond. J’ai le code de la porte alors j’entre mais je suis certain que l’hôte est présente dans les lieux alors je me mets dans le canapé et sors mon ordinateur en attendant. On peut dire qu’elle a eu une bonne surprise quand elle est sortie de sa chambre 😅. En fait, elle dormait et ne m’a donc pas entendu. Elle est super sympa, bien qu’un peu excentrique et la maison est vraiment hyper confortable. Un super choix pour passer du temps à Lafayette !
 
 **Dimanche 2 Juin**
 
-Une fois levé, je commence à me préparer pour filer pour mon rendez-vous. Mais hors de question que je parte avant que mon hôte ne me fasse un petit-déjeuner ! J’aurais donc le droit à du café, du jus d’orange et des biscuits avec confiture : Royal !
+Une fois levé, je commence à me préparer pour filer vers mon rendez-vous. Mais hors de question que je ne parte avant que mon hôte ne me fasse un petit-déjeuner (elle y tenait absolument)! J’aurais donc le droit à du café, du jus d’orange et des biscuits avec confiture : Royal !
 Mais quel est ce rendez-vous ? Eh bien j’ai réservé une visite de 2h dans l’un des marais autour de Lafayette ! je pars donc pour le lac Martin afin de [monter sur un bateau]( https://champagnesswamptours.com/) pour apercevoir oiseaux et alligators.
 
 ![Marais du lac Martin](./swamp1.jpg)
