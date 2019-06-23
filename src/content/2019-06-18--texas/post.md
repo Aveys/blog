@@ -9,7 +9,7 @@ tags:
   - USA
 draft: false
 ---
-**Dimanche 2 Juin 2019**
+**Dimanche 2 Juin 2019** 
 
 Je quitte la Louisiane pour entrer au Texas, plus grand état américain après l’Alaska (mais est-ce que ça compte vraiment ?). En comparaison, la France rentrerait assez finalement dans le Texas si on les superpose. 
 
