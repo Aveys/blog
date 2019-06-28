@@ -38,7 +38,7 @@ Je me gare tout au bout de la route, là où sont les parkings gratuits. On déc
 
 Je commence déjà à me rendre compte de l’excentricité du lieu en passant devant le Luxor (thème : Égypte) et le Mandalay Bay (thème : L’Asie du sud-est). Les jardins sont magnifiques pour l’un, le bâtiment gigantesque pour l’autre. Mais c’est surtout la chaleur accablante qui me frappe : les 40 minutes dehors ne sont pas loin de me transformer en viande séchées (faudra que j’en goute un jour d’ailleurs). Heureusement, ma chambre est prête et après une petite douche je commence à explorer le Strip. C’est d’ailleurs ce que je vais faire pendant mes 3 jours sur place donc plutôt que faire un récit chronologique je vais plutôt vous mettre des photos et raconter quelques anecdotes 
 
-** 11,12,13 Juin**
+**11,12,13 Juin**
 
 ![Le strip de Las Vegas](./vegas1.jpg)
 ![Le strip de Las Vegas](./vegas2.jpg)
@@ -80,6 +80,6 @@ Je suis tombé sur le magasin officiel de Coca-Cola et miracle ! J’ai trouvé 
 
 J’ai perdu en tout 130$ au casino. On connait tous quelqu’un qui est allé à Las Vegas et qui a gagné de quoi rembourser son voyage. Hé bah c’est pas moi !
 
-**13 Juin**
+**Jeudi 13 Juin**
 
 Je repars tranquillement de Las Vegas. J’aurai passé trois jours avec des étoiles dans les yeux. Rien que rentrer dans un casino, et on a l’impression d’être dans un autre monde (Palme du décor intérieur attribué au Venitian et au New York-New York). Je reviendrai en tout cas avec plaisir dans cette ville avec l’envie cette fois d’aller voir ce qu’il y a en dehors du Strip et des casinos. Direction Los Angeles car je suis attendu ce soir !
