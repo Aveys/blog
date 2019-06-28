@@ -43,3 +43,6 @@
 - id: Texas
   description: Tous les articles qui se passent au Texas, Etats-Unis
   image: img/texas.jpg
+- id: Nevada
+  description: Tous les articles qui se passent au Nevada, Etats-Unis
+  image: img/drapeau-usa.jpg
