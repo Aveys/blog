@@ -1,0 +1,1189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="BookmarkManager">
+    <bookmark url="file://$PROJECT_DIR$/gatsby-node.js" line="14" mnemonic="5" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4fa8634d-aff5-42c0-b862-f274d97dbb49" name="Default Changelist" comment="Article 26 : update location" />
+    <ignored path="$PROJECT_DIR$/.tmp/" />
+    <ignored path="$PROJECT_DIR$/temp/" />
+    <ignored path="$PROJECT_DIR$/tmp/" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileEditorManager">
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
+      <file pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/content/tag.yaml">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="799">
+              <caret line="47" column="28" selection-start-line="47" selection-start-column="28" selection-end-line="47" selection-end-column="28" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/src/content/2019-06-27--vegas/post.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="FIRST">
+              <first_editor relative-caret-position="170">
+                <caret line="10" column="3" selection-start-line="10" selection-start-column="3" selection-end-line="10" selection-end-column="3" />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/content/location.yaml">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="34">
+              <caret line="2" column="24" selection-start-line="2" selection-start-column="24" selection-end-line="2" selection-end-column="24" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+        <option value="CSS File" />
+        <option value="TypeScript JSX File" />
+      </list>
+    </option>
+  </component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>Ecrit</find>
+      <find>ox</find>
+      <find>fox-f</find>
+      <find>fox-face</find>
+      <find>rel=</find>
+      <find>allta</find>
+      <find>{{</find>
+      <find>color</find>
+      <find>material</find>
+      <find>order:</find>
+      <find>&lt;mate</find>
+      <find>materi</find>
+      <find>::</find>
+      <find>Link</find>
+      <find>vertical-timeline-element-title</find>
+      <find>border-color</find>
+      <find>#d</find>
+      <find>sitemap</find>
+      <find>Titre temporaire</find>
+      <find></find>
+      <find>Facebook</find>
+      <find>cm</find>
+      <find>:D</find>
+      <find>:/</find>
+      <find>cote</find>
+      <find>:(</find>
+      <find>•</find>
+      <find>ca</find>
+      <find>sur Nash</find>
+      <find>ses</find>
+    </findStrings>
+    <replaceStrings>
+      <replace>*</replace>
+    </replaceStrings>
+  </component>
+  <component name="Git.Settings">
+    <option name="UPDATE_TYPE" value="MERGE" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="ouest-part-2" />
+      </map>
+    </option>
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/content/2019-05-27--washington/post.md" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="IdeDocumentHistory">
+    <option name="CHANGED_PATHS">
+      <list>
+        <option value="$PROJECT_DIR$/gatsby-node.js" />
+        <option value="$PROJECT_DIR$/src/content/2019-02-26--objectif-route/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-03-01--objectif-route/post.md" />
+        <option value="$PROJECT_DIR$/src/components/LocationPanel/LocationPanel.tsx" />
+        <option value="$PROJECT_DIR$/src/components/LocationPanel/FloatingMenu.tsx" />
+        <option value="$PROJECT_DIR$/src/components/LocationPanel/FloatingMenuItem.tsx" />
+        <option value="$PROJECT_DIR$/src/pages/categories.tsx" />
+        <option value="$PROJECT_DIR$/src/templates/post.tsx" />
+        <option value="$PROJECT_DIR$/src/content/2019-03-08--checklist/post.md" />
+        <option value="$PROJECT_DIR$/public/rss.xml" />
+        <option value="$PROJECT_DIR$/src/content/2019-03-15--equipement-depart/post.md" />
+        <option value="$PROJECT_DIR$/src/components/icons/instagram.tsx" />
+        <option value="$PROJECT_DIR$/src/components/Footer.tsx" />
+        <option value="$PROJECT_DIR$/src/pages/timeline.tsx" />
+        <option value="$PROJECT_DIR$/src/templates/author.tsx" />
+        <option value="$PROJECT_DIR$/src/pages/about.tsx" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-04--gaspesie/post.md" />
+        <option value="$PROJECT_DIR$/src/components/AuthorCard.tsx" />
+        <option value="$PROJECT_DIR$/src/pages/index.tsx" />
+        <option value="$PROJECT_DIR$/src/components/PostContent.tsx" />
+        <option value="$PROJECT_DIR$/src/components/header/SiteNav.tsx" />
+        <option value="$PROJECT_DIR$/src/content/2019-04-18--comment-acheter-voiture/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-01--amenagement-van/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-04--quebec-gaspesie/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-07--acadie-nv-brunswick/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-11--cap-breton/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-15--halifax/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-18--baie-fundy/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-23--boston/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-31--shenandoah/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-27--washington/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-25--boston/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-05-21--usa-acadia/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-04-10--arrivee-montreal/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-01--bilan-1-mois/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-04--blue-ridge/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-05--smoky-mountains/post.md" />
+        <option value="$PROJECT_DIR$/.netlify/config.json" />
+        <option value="$PROJECT_DIR$/gatsby-config.js" />
+        <option value="$PROJECT_DIR$/.circleci/config.yml" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-12--Nashville/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-12--nashville/post.md" />
+        <option value="$PROJECT_DIR$/package.json" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-15--mississippi/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-16--louisiane/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-23--ouest-part-1/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-18--texas/post.md" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-24--ouest-part-2/post.md" />
+        <option value="$PROJECT_DIR$/src/content/tag.yaml" />
+        <option value="$PROJECT_DIR$/src/content/location.yaml" />
+        <option value="$PROJECT_DIR$/src/content/2019-06-27--vegas/post.md" />
+      </list>
+    </option>
+  </component>
+  <component name="JsFlowSettings">
+    <service-enabled>true</service-enabled>
+    <exe-path />
+    <other-services-enabled>true</other-services-enabled>
+    <auto-save>true</auto-save>
+  </component>
+  <component name="ProjectFrameBounds" extendedState="6">
+    <option name="x" value="-12" />
+    <option name="y" value="-12" />
+    <option name="width" value="2100" />
+    <option name="height" value="1500" />
+  </component>
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectView">
+    <navigator proportions="" version="1">
+      <foldersAlwaysOnTop value="true" />
+    </navigator>
+    <panes>
+      <pane id="Scope" />
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="blog2" type="b2602c69:ProjectViewProjectNode" />
+              <item name="blog2" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="blog2" type="b2602c69:ProjectViewProjectNode" />
+              <item name="blog2" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="blog2" type="b2602c69:ProjectViewProjectNode" />
+              <item name="blog2" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="content" type="462c0819:PsiDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="JavaScriptWeakerCompletionTypeGuess" value="true" />
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/.netlify" />
+    <property name="list.type.of.created.stylesheet" value="CSS" />
+    <property name="nodejs_interpreter_path" value="node" />
+    <property name="nodejs_interpreter_path.stuck_in_default_project" value="undefined stuck path" />
+    <property name="nodejs_npm_path_reset_for_default_project" value="true" />
+    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="prettierjs.PrettierConfiguration.Package" value="C:\Users\fofox\WebstormProjects\blog2\node_modules\prettier" />
+    <property name="settings.editor.selected.configurable" value="settings.nodejs" />
+    <property name="ts.external.directory.path" value="C:\Users\fofox\WebstormProjects\blog2\node_modules\typescript\lib" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\fofox\WebstormProjects\blog2\src\content\2019-05-04--quebec-gaspesie" />
+      <recent name="C:\Users\fofox\WebstormProjects\blog2\src\content\img" />
+      <recent name="C:\Users\fofox\WebstormProjects\blog2\src" />
+      <recent name="C:\Users\fofox\WebstormProjects\blog2\src\components\LocationPanel" />
+      <recent name="C:\Users\fofox\WebstormProjects\blog2" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\fofox\WebstormProjects\blog2\.netlify" />
+      <recent name="C:\Users\fofox\WebstormProjects\blog2\src\content\img" />
+      <recent name="C:\Users\fofox\WebstormProjects\blog2\src\content\2019-05-11--cap-breton" />
+      <recent name="C:\Users\fofox\WebstormProjects\blog2\src\content\2019-05-04--quebec-gaspesie" />
+      <recent name="C:\Users\fofox\WebstormProjects\blog2\src\content\2019-05-01--amenagement-van" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4fa8634d-aff5-42c0-b862-f274d97dbb49" name="Default Changelist" comment="" />
+      <created>1548678871748</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1548678871748</updated>
+      <workItem from="1548678876543" duration="289000" />
+      <workItem from="1548679365482" duration="3593000" />
+      <workItem from="1548848164635" duration="3655000" />
+      <workItem from="1548854871948" duration="2638000" />
+      <workItem from="1548857879951" duration="5393000" />
+      <workItem from="1548951944972" duration="4623000" />
+      <workItem from="1549269675809" duration="664000" />
+      <workItem from="1549281012173" duration="498000" />
+      <workItem from="1549287668433" duration="2040000" />
+      <workItem from="1549551083279" duration="3809000" />
+      <workItem from="1549920228699" duration="6683000" />
+      <workItem from="1549963412099" duration="24426000" />
+      <workItem from="1550501965749" duration="1054000" />
+      <workItem from="1550506645415" duration="8407000" />
+      <workItem from="1550568105484" duration="7702000" />
+      <workItem from="1550580173337" duration="21479000" />
+      <workItem from="1551104881750" duration="13843000" />
+      <workItem from="1551171426317" duration="10923000" />
+      <workItem from="1551303790789" duration="3972000" />
+      <workItem from="1551339327873" duration="890000" />
+      <workItem from="1551427737216" duration="5260000" />
+      <workItem from="1551540819691" duration="5710000" />
+      <workItem from="1551998797682" duration="2188000" />
+      <workItem from="1552038896914" duration="5294000" />
+      <workItem from="1554463694855" duration="8304000" />
+      <workItem from="1554744716611" duration="3603000" />
+      <workItem from="1554847647704" duration="1688000" />
+      <workItem from="1554983957509" duration="2586000" />
+      <workItem from="1555619071570" duration="4319000" />
+      <workItem from="1555692226702" duration="1254000" />
+      <workItem from="1555872821428" duration="1654000" />
+      <workItem from="1556756634420" duration="2112000" />
+      <workItem from="1556800108058" duration="2034000" />
+      <workItem from="1556935666752" duration="468000" />
+      <workItem from="1557093698562" duration="4697000" />
+      <workItem from="1557266772251" duration="1660000" />
+      <workItem from="1557401125088" duration="1495000" />
+      <workItem from="1557518268358" duration="5571000" />
+      <workItem from="1557529166049" duration="124000" />
+      <workItem from="1557603904712" duration="4369000" />
+      <workItem from="1557874861751" duration="614000" />
+      <workItem from="1557876065701" duration="1770000" />
+      <workItem from="1557959205012" duration="897000" />
+      <workItem from="1558107457511" duration="3326000" />
+      <workItem from="1558454089739" duration="2653000" />
+      <workItem from="1558559360708" duration="5296000" />
+      <workItem from="1558795455091" duration="3081000" />
+      <workItem from="1558990023792" duration="5489000" />
+      <workItem from="1559309278025" duration="420000" />
+      <workItem from="1559316704082" duration="1286000" />
+      <workItem from="1559336899868" duration="5588000" />
+      <workItem from="1559441867997" duration="2087000" />
+      <workItem from="1559684813540" duration="13697000" />
+      <workItem from="1559783934082" duration="3524000" />
+      <workItem from="1560381002339" duration="5517000" />
+      <workItem from="1560707452668" duration="1223000" />
+      <workItem from="1560744450137" duration="2679000" />
+      <workItem from="1560901859282" duration="3576000" />
+      <workItem from="1561322070329" duration="3998000" />
+      <workItem from="1561663362596" duration="1181000" />
+      <workItem from="1561740629729" duration="3037000" />
+      <workItem from="1561999852519" duration="648000" />
+    </task>
+    <task id="LOCAL-00026" summary="fix text">
+      <created>1555873176213</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1555873176213</updated>
+    </task>
+    <task id="LOCAL-00027" summary="ébauche article 7">
+      <created>1556760548102</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1556760548103</updated>
+    </task>
+    <task id="LOCAL-00028" summary="ébauche article 8">
+      <created>1556761260643</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1556761260643</updated>
+    </task>
+    <task id="LOCAL-00029" summary="Article 7">
+      <created>1556800872696</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1556800872696</updated>
+    </task>
+    <task id="LOCAL-00030" summary="Article 7">
+      <created>1556801904953</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1556801904953</updated>
+    </task>
+    <task id="LOCAL-00031" summary="Article 8 WIP &amp; limit post on main page">
+      <created>1557152122642</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1557152122642</updated>
+    </task>
+    <task id="LOCAL-00032" summary="Article 8 fini">
+      <created>1557153884011</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1557153884011</updated>
+    </task>
+    <task id="LOCAL-00033" summary="Article 9 fini">
+      <created>1557402403197</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1557402403198</updated>
+    </task>
+    <task id="LOCAL-00034" summary="Article 10 fini, Texte justifie, See more texte">
+      <created>1557607005500</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1557607005500</updated>
+    </task>
+    <task id="LOCAL-00035" summary="Article 11">
+      <created>1557959456636</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1557959456637</updated>
+    </task>
+    <task id="LOCAL-00036" summary="Article 12">
+      <created>1558122584663</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1558122584663</updated>
+    </task>
+    <task id="LOCAL-00037" summary="Add photos link">
+      <created>1558123378212</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1558123378212</updated>
+    </task>
+    <task id="LOCAL-00038" summary="Article 13">
+      <created>1558455829127</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1558455829127</updated>
+    </task>
+    <task id="LOCAL-00039" summary="Merge branch 'master' into develop&#10;&#10;# Conflicts:&#10;#&#9;src/content/2019-05-18--baie-fundy/post.md">
+      <created>1558456085326</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1558456085326</updated>
+    </task>
+    <task id="LOCAL-00040" summary="Article 14">
+      <created>1558797059308</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1558797059308</updated>
+    </task>
+    <task id="LOCAL-00041" summary="Merge branch 'master' into develop&#10;&#10;# Conflicts:&#10;#&#9;src/content/2019-05-21--usa-acadia/post.md&#10;#&#9;src/content/tag.yaml">
+      <created>1558797182890</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1558797182890</updated>
+    </task>
+    <task id="LOCAL-00042" summary="fix date">
+      <created>1558798639414</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1558798639414</updated>
+    </task>
+    <task id="LOCAL-00043" summary="Article 15">
+      <created>1558994179652</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1558994179652</updated>
+    </task>
+    <task id="LOCAL-00044" summary="Add photos">
+      <created>1558994234681</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1558994234681</updated>
+    </task>
+    <task id="LOCAL-00045" summary="Merge branch 'master' into develop&#10;&#10;# Conflicts:&#10;#&#9;src/content/2019-05-25--boston/post.md&#10;#&#9;src/content/location.yaml">
+      <created>1558995494777</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1558995494777</updated>
+    </task>
+    <task id="LOCAL-00046" summary="Fix missing pic">
+      <created>1558997216548</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1558997216548</updated>
+    </task>
+    <task id="LOCAL-00047" summary="merge &amp; location">
+      <created>1559317034273</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1559317034273</updated>
+    </task>
+    <task id="LOCAL-00048" summary="Article 16">
+      <created>1559317799336</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1559317799337</updated>
+    </task>
+    <task id="LOCAL-00049" summary="correction">
+      <created>1559340621327</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1559340621327</updated>
+    </task>
+    <task id="LOCAL-00050" summary="Fix title in article and article 17">
+      <created>1559344760471</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1559344760481</updated>
+    </task>
+    <task id="LOCAL-00051" summary="correction">
+      <created>1559442997326</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1559442997327</updated>
+    </task>
+    <task id="LOCAL-00052" summary="Article 18">
+      <created>1559687998892</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1559687998895</updated>
+    </task>
+    <task id="LOCAL-00053" summary="Article 19">
+      <created>1559691653654</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1559691653654</updated>
+    </task>
+    <task id="LOCAL-00054" summary="try to fix build failing">
+      <created>1559699267575</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1559699267575</updated>
+    </task>
+    <task id="LOCAL-00055" summary="try to fix build failing">
+      <created>1559703909888</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1559703909889</updated>
+    </task>
+    <task id="LOCAL-00056" summary="try to fix build failing">
+      <created>1559704276965</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1559704276965</updated>
+    </task>
+    <task id="LOCAL-00057" summary="Add netlify config">
+      <created>1559784799882</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1559784799885</updated>
+    </task>
+    <task id="LOCAL-00058" summary="revert">
+      <created>1559785136512</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1559785136513</updated>
+    </task>
+    <task id="LOCAL-00059" summary="remove webp">
+      <created>1559785406046</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1559785406046</updated>
+    </task>
+    <task id="LOCAL-00060" summary="try to set CPU">
+      <created>1559786729582</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1559786729582</updated>
+    </task>
+    <task id="LOCAL-00061" summary="update gatsby">
+      <created>1560383350455</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1560383350457</updated>
+    </task>
+    <task id="LOCAL-00062" summary="finish build setup">
+      <created>1560383624727</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1560383624727</updated>
+    </task>
+    <task id="LOCAL-00063" summary="Article 20">
+      <created>1560387799305</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1560387799306</updated>
+    </task>
+    <task id="LOCAL-00064" summary="fix dependencies">
+      <created>1560388811509</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1560388811509</updated>
+    </task>
+    <task id="LOCAL-00065" summary="Article 21">
+      <created>1560708504430</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1560708504431</updated>
+    </task>
+    <task id="LOCAL-00066" summary="Article 22">
+      <created>1560746048026</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1560746048027</updated>
+    </task>
+    <task id="LOCAL-00067" summary="update location">
+      <created>1560746173396</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1560746173396</updated>
+    </task>
+    <task id="LOCAL-00068" summary="Article 23 : Texas">
+      <created>1560904528620</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1560904528621</updated>
+    </task>
+    <task id="LOCAL-00069" summary="Article 24 : Ouest Part 1">
+      <created>1561324406023</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1561324406025</updated>
+    </task>
+    <task id="LOCAL-00070" summary="Article 24 : Ouest Part 1 (photos)">
+      <created>1561324460439</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1561324460440</updated>
+    </task>
+    <task id="LOCAL-00071" summary="Article 25 : Ouest Part 2">
+      <created>1561326060398</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1561326060398</updated>
+    </task>
+    <task id="LOCAL-00072" summary="Article 26 : Vegas">
+      <created>1561742095801</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1561742095802</updated>
+    </task>
+    <task id="LOCAL-00073" summary="Article 26 : Vegas (add cover)">
+      <created>1561742303300</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1561742303300</updated>
+    </task>
+    <task id="LOCAL-00074" summary="Article 26 : update location">
+      <created>1561742769556</created>
+      <option name="number" value="00074" />
+      <option name="presentableId" value="LOCAL-00074" />
+      <option name="project" value="LOCAL" />
+      <updated>1561742769556</updated>
+    </task>
+    <option name="localTasksCounter" value="75" />
+    <servers />
+  </component>
+  <component name="TimeTrackingManager">
+    <option name="totallyTimeSpent" value="262558000" />
+  </component>
+  <component name="ToolWindowManager">
+    <frame x="-7" y="-7" width="1935" height="1175" extended-state="6" />
+    <layout>
+      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.12223393" />
+      <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
+      <window_info id="Favorites" order="2" side_tool="true" />
+      <window_info id="npm" order="3" side_tool="true" />
+      <window_info anchor="bottom" id="Message" order="0" />
+      <window_info anchor="bottom" id="Find" order="1" weight="0.32981783" />
+      <window_info anchor="bottom" id="Run" order="2" weight="0.32981783" />
+      <window_info anchor="bottom" id="Debug" order="3" weight="0.4" />
+      <window_info anchor="bottom" id="Cvs" order="4" weight="0.25" />
+      <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
+      <window_info anchor="bottom" id="TODO" order="6" />
+      <window_info anchor="bottom" id="Docker" order="7" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Version Control" order="8" weight="0.32981783" />
+      <window_info active="true" anchor="bottom" id="Terminal" order="9" sideWeight="0.4963119" visible="true" weight="0.22051774" />
+      <window_info anchor="bottom" id="Event Log" order="10" sideWeight="0.5036881" side_tool="true" weight="0.22051774" />
+      <window_info anchor="bottom" id="TypeScript" order="11" />
+      <window_info anchor="bottom" id="Messages" order="12" />
+      <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
+      <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
+      <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
+    </layout>
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="RECENTLY_FILTERED_USER_GROUPS">
+                <collection />
+              </option>
+              <option name="RECENTLY_FILTERED_BRANCH_GROUPS">
+                <collection />
+              </option>
+              <option name="COLUMN_ORDER">
+                <list>
+                  <option value="0" />
+                  <option value="1" />
+                  <option value="2" />
+                  <option value="3" />
+                </list>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="RECENT_FILTERS">
+      <map>
+        <entry key="Branch">
+          <value>
+            <list />
+          </value>
+        </entry>
+        <entry key="User">
+          <value>
+            <list />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
+    <MESSAGE value="merge &amp; location" />
+    <MESSAGE value="Article 16" />
+    <MESSAGE value="Fix title in article and article 17" />
+    <MESSAGE value="correction" />
+    <MESSAGE value="Article 18" />
+    <MESSAGE value="Article 19" />
+    <MESSAGE value="try to fix build failing" />
+    <MESSAGE value="Add netlify config" />
+    <MESSAGE value="revert" />
+    <MESSAGE value="remove webp" />
+    <MESSAGE value="try to set CPU" />
+    <MESSAGE value="update gatsby" />
+    <MESSAGE value="finish build setup" />
+    <MESSAGE value="Article 20" />
+    <MESSAGE value="fix dependencies" />
+    <MESSAGE value="Article 21" />
+    <MESSAGE value="Article 22" />
+    <MESSAGE value="update location" />
+    <MESSAGE value="Article 23 : Texas" />
+    <MESSAGE value="Article 24 : Ouest Part 1" />
+    <MESSAGE value="Article 24 : Ouest Part 1 (photos)" />
+    <MESSAGE value="Article 25 : Ouest Part 2" />
+    <MESSAGE value="Article 26 : Vegas" />
+    <MESSAGE value="Article 26 : Vegas (add cover)" />
+    <MESSAGE value="Article 26 : update location" />
+    <option name="LAST_COMMIT_MESSAGE" value="Article 26 : update location" />
+    <option name="REFORMAT_BEFORE_PROJECT_COMMIT" value="true" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/src/content/author.yaml">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/templates/author.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3162">
+          <caret line="213" column="18" selection-start-line="213" selection-start-column="18" selection-end-line="213" selection-end-column="18" />
+          <folding>
+            <element signature="e#0#33#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/layouts/index.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="34">
+          <caret line="6" column="42" selection-start-line="6" selection-start-column="42" selection-end-line="6" selection-end-column="42" />
+          <folding>
+            <element signature="e#0#44#0" expanded="true" />
+            <element signature="e#170#215#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/pages/timeline.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="731">
+          <caret line="81" column="43" selection-start-line="81" selection-start-column="43" selection-end-line="81" selection-end-column="43" />
+          <folding>
+            <element signature="e#160#203#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/components/PostCard.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3587">
+          <caret line="222" column="47" selection-start-line="222" selection-start-column="47" selection-end-line="222" selection-end-column="47" />
+          <folding>
+            <element signature="e#0#30#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/styles/shared.ts">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1292">
+          <caret line="79" column="20" selection-start-line="79" selection-start-column="20" selection-end-line="79" selection-end-column="20" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/styles/colors.ts">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/pages/about.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1632">
+          <caret line="107" column="24" selection-start-line="107" selection-start-column="24" selection-end-line="107" selection-end-column="24" />
+          <folding>
+            <element signature="e#0#37#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-04--quebec-gaspesie/cover.jpg">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/pages/index.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="255">
+          <caret line="40" column="56" selection-start-line="40" selection-start-column="56" selection-end-line="40" selection-end-column="56" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/components/PostContent.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="323">
+          <caret line="396" column="2" selection-start-line="396" selection-start-column="2" selection-end-line="396" selection-end-column="2" />
+          <folding>
+            <element signature="e#0#72#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/components/Wrapper.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <folding>
+            <element signature="e#0#31#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/templates/post.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="4777">
+          <caret line="303" selection-start-line="303" selection-end-line="303" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/components/AuthorCard.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="544">
+          <caret line="38" column="1" selection-start-line="38" selection-start-column="1" selection-end-line="38" selection-end-column="1" />
+          <folding>
+            <element signature="e#0#30#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/components/header/SiteNav.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="680">
+          <caret line="171" column="23" selection-start-line="171" selection-start-column="23" selection-end-line="171" selection-end-column="23" />
+          <folding>
+            <element signature="e#33#63#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/templates/tags.tsx">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <folding>
+            <element signature="e#0#33#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-04-18--comment-acheter-voiture/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="136">
+            <caret line="8" column="10" selection-start-line="8" selection-start-column="10" selection-end-line="8" selection-end-column="10" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-01--amenagement-van/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="134">
+            <caret line="8" column="10" selection-start-line="8" selection-start-column="10" selection-end-line="8" selection-end-column="10" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-04--quebec-gaspesie/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="136">
+            <caret line="8" column="10" selection-start-line="8" selection-start-column="10" selection-end-line="8" selection-end-column="10" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-07--acadie-nv-brunswick/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="136">
+            <caret line="8" column="10" selection-start-line="8" selection-start-column="10" selection-end-line="8" selection-end-column="10" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-11--cap-breton/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="136">
+            <caret line="8" column="10" selection-start-line="8" selection-start-column="10" selection-end-line="8" selection-end-column="10" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-15--halifax/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="136">
+            <caret line="8" column="10" selection-start-line="8" selection-start-column="10" selection-end-line="8" selection-end-column="10" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-18--baie-fundy/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="136">
+            <caret line="8" column="10" selection-start-line="8" selection-start-column="10" selection-end-line="8" selection-end-column="10" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-21--usa-acadia/acadia2.jpg">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-23--boston/cover.jpg" />
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-23--boston/post.md" />
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-31--shenandoah/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor>
+            <caret selection-end-line="10" selection-end-column="3" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-03-01--objectif-route/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="-475">
+            <caret line="37" selection-start-line="37" selection-end-line="37" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-21--usa-acadia/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="204">
+            <caret line="12" selection-start-line="12" selection-end-line="12" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-25--boston/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="255">
+            <caret line="15" column="18" selection-start-line="15" selection-start-column="18" selection-end-line="15" selection-end-column="18" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-05-27--washington/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="170">
+            <caret line="10" selection-start-line="10" selection-end-line="10" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-04-10--arrivee-montreal/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="187">
+            <caret line="11" selection-start-line="11" selection-end-line="11" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-01--bilan-1-mois/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="494">
+            <caret line="51" selection-start-line="51" selection-end-line="51" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/.circleci/config.yaml" />
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-05--smoky-mountains/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="833">
+            <caret line="49" selection-start-line="49" selection-end-line="49" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/gatsby-config.js">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1071">
+          <caret line="63" column="26" selection-start-line="63" selection-start-column="26" selection-end-line="63" selection-end-column="26" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/.netlify/config.json">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/.circleci/config.yml">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="850">
+          <caret line="52" column="37" selection-start-line="52" selection-start-column="37" selection-end-line="52" selection-end-column="37" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-02-01--Le-Debut-dune-aventure-canadienne/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="272">
+            <caret line="16" selection-start-line="16" selection-end-line="16" selection-end-column="53" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-16--louisiane/swamp3.jpg">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-16--louisiane/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor>
+            <caret selection-end-line="10" selection-end-column="3" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-15--mississippi/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="647">
+            <caret line="46" selection-start-line="46" selection-end-line="46" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/package.json">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="459">
+          <caret line="27" column="26" selection-start-line="27" selection-start-column="26" selection-end-line="27" selection-end-column="26" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-12--nashville/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor>
+            <caret selection-end-line="11" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-04--blue-ridge/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor>
+            <caret selection-end-line="10" selection-end-column="3" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-18--texas/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="187">
+            <caret line="11" column="25" selection-start-line="11" selection-start-column="25" selection-end-line="11" selection-end-column="25" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-24--ouest-part-2/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor>
+            <caret selection-end-line="10" selection-end-column="3" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-23--ouest-part-1/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="729">
+            <caret line="71" column="35" selection-start-line="71" selection-start-column="35" selection-end-line="71" selection-end-column="35" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/tag.yaml">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="799">
+          <caret line="47" column="28" selection-start-line="47" selection-start-column="28" selection-end-line="47" selection-end-column="28" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/location.yaml">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="34">
+          <caret line="2" column="24" selection-start-line="2" selection-start-column="24" selection-end-line="2" selection-end-column="24" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/content/2019-06-27--vegas/post.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="170">
+            <caret line="10" column="3" selection-start-line="10" selection-start-column="3" selection-end-line="10" selection-end-column="3" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

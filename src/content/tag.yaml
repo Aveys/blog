@@ -46,3 +46,6 @@
 - id: Nevada
   description: Tous les articles qui se passent au Nevada, Etats-Unis
   image: img/drapeau-usa.jpg
+- id: Californie
+  description: Tous les articles qui se passent en Californie, Etats-Unis
+  image: img/dreapeau-californie.png
