@@ -49,3 +49,6 @@
 - id: Californie
   description: Tous les articles qui se passent en Californie, Etats-Unis
   image: img/dreapeau-californie.png
+- id: Orgeon
+  description: Tous les articles qui se passent en Oregon, Etats-Unis
+  image: img/oregon-flag.jpg
