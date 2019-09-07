@@ -72,4 +72,5 @@ Assiette monstrueuse, Sauce Barbecue maison à tomber par terre, … C’est val
 ![Portland, Oregon](./portland3.jpg)
 ![Portland, Oregon](./portland4.jpg)
 
+Au final, Portland c'est une ville que j'ai vraiment apprécié. C'est pas trés grand, totalement décontracté et niveau brasseries, cette ville est imbattable en quantité-qualité. Vraiment une chouette découverte !
 Dernier passage par le centre-ville de Portland, demain c’est le départ pour aller voir les mythiques volcans de l’état de Washington !
