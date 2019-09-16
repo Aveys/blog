@@ -52,3 +52,6 @@
 - id: Orgeon
   description: Tous les articles qui se passent en Oregon, Etats-Unis
   image: img/oregon-flag.jpg
+- id: Washington
+  description: Tous les articles qui se passent dans l'état du Washington, Etats-Unis
+  image: img/drapeau-usa.jpg
