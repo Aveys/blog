@@ -36,6 +36,6 @@ Après une nuit pluvieuse, je commence l’ascension vers le mont Rainier. Pas d
 Je reprends ensuite la voiture et quitte les cascades, déçu par la météo. J’ai toujours été intrigué par l’histoire du mont St Helens et je n’ai toujours vu le mont Rainier que de loin. Je vais devoir revenir dans ce coin par beau temps ! 
 
 ![Mont-Rainier vu de loin](./past.jpg)
-_<small>Photo prise lors d'un précédent voyage autour de Seattle (Août 2017)</small>_
+_<small>Photo du mont Rainier prise lors d'un précédent voyage autour de Seattle (Août 2017)</small>_
 
 Je retourne en direction de la mer pour faire mon tout dernier parc national : Olympic. En espérant que la météo s’améliore ….
