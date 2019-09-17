@@ -11,14 +11,14 @@ draft: false
 ---
 **Mardi 2 Juillet** 
 
-Après un rapide petit-déjeuner à l’auberge de Portland, je reprends la route et entre dans l’état de Washington, mon dernier état américain de mon voyage. Le but de la journée est de rejoindre le Mont St-Helens. Il fait parti de la chaine des volcans des cascades et est tristement connu pour son éruption du 18 mai 1980 qui tué 57 personnes et transformé 380 km2 en paysage lunaire. Cette éruption a sinistré toute la région et reste la plus importante de l’histoire des États-Unis. 
+Après un rapide petit-déjeuner à l’auberge de Portland, je reprends la route et entre dans l’état de Washington, le dernier état américain de mon voyage. Le but de la journée est de rejoindre le Mont St-Helens. Il fait partie de la chaine des volcans des cascades et est tristement connu pour son éruption du 18 mai 1980 qui tué 57 personnes et transformé 380 km2 en paysage lunaire. Cette éruption a sinistré toute la région et reste la plus importante de l’histoire des États-Unis. 
 
-Malheureusement plus je m’approche du volcan, plus le temps est gris. Et ça ne s’améliore pas au fur et à mesure que je monte à l’observatoire où je me retrouve totalement dans les nuages et le brouillard. Heureusement l’observatoire propose une sorte de musée qui explique les différentes étapes du volcan qui ont abouti à la destruction totale de sa face nord ainsi qu’un film de 30 minutes. Je n’ai pas beaucoup de photos de l’endroit.
+Malheureusement plus je m’approche du volcan, plus le temps est gris. Et ça ne s’améliore pas au fur et à mesure de ma montée vers l’observatoire où je vais me retrouver totalement dans les nuages et le brouillard. Heureusement l’observatoire propose une sorte de musée qui explique les différentes étapes du volcan qui ont abouti à la destruction totale de sa face nord ainsi qu’un film de 30 minutes. Je n’ai pas beaucoup de photos de l’endroit.
 
 ![Mont St Helens, illustration](./helen1.jpg)
 ![Mont St Helens, illustration](./helen2.jpg)
 
-Un peu déçu de ne rien voir, je redescends et me dirige vers le deuxième volcan le plus connu de la région : Le Mont Rainier. Je m’arrête pour la nuit au pied du parc dans une forêt.
+Un peu déçu de ne rien voir, je redescends et me dirige vers le deuxième volcan le plus connu de la région : Le Mont Rainier. Je m’arrête pour la nuit au pied du parc, dans une forêt.
 
 **Mercredi 3 Juillet**
 
