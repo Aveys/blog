@@ -308,6 +308,11 @@ const GlobalStyles = css`
     vertical-align: middle;
   }
 
+  .map-frame{
+    width:800px;
+    height: 450px;
+  }
+  
   fieldset {
     margin: 0;
     padding: 0;

@@ -170,9 +170,7 @@ const IndexPage: React.FunctionComponent<IndexProps> = props => {
           </div>
         </header>
         <main id="site-main" css={[SiteMain, outer]}>
-
           <div css={inner}>
-
             <div css={[PostFeed, PostFeedRaise]}>
               {props.data.allMarkdownRemark.edges.map(post => {
                 // filter out drafts in production
