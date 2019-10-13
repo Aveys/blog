@@ -93,7 +93,7 @@ const TimelinePage: React.FunctionComponent<CategorieProps> = props => {
 
 export const pageQuery = graphql`
   query {
-    allMarkdownRemark(sort: { fields: [frontmatter___date], order: ASC }) {
+    allMarkdownRemark(filter: { frontmatter: { draft: { ne: true } } }, sort: { fields: [frontmatter___date], order: ASC }) {
       edges {
         node {
           timeToRead

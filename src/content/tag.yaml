@@ -55,3 +55,6 @@
 - id: Washington
   description: Tous les articles qui se passent dans l'état du Washington, Etats-Unis
   image: img/drapeau-usa.jpg
+- id: Colombie-Britanique
+  description: Tous les articles qui se passent en Colombie-Britanique, Canada
+  image: img/bc.png

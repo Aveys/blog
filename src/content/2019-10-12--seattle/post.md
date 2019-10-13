@@ -9,7 +9,7 @@ tags:
   - USA
 draft: false
 ---
-**Lundi 7 Juillet**
+**Dimanche 7 Juillet**  
 
 Levé aux alentour de 9h, je pars en direction du Museum of flight situé à l’aéroport de Seattle – King. C’est un petit aérodrome situé juste à côté du musée et sur lequel on peut atterrir pour justement aller le visiter. Ce musée de l’aviation est l’un des plus connus du monde et propose une collection au moins aussi conséquente que l’Air & Space à Washington. 
 
@@ -41,7 +41,7 @@ Vu que c’est mon dernier jour sur les terres américaine, je prends un petit m
 
 ![Motel](./motel.jpg)
 
-**Mardi 8 Juillet**
+**Lundi 8 Juillet**
 
 C’est le grand jour ! Après 2 mois aux USA, je reviens sur le territoire canadien. Mais avant ça, je prends mon temps en passant dans voir un film dans un cinéma. Pas de grandes différences avec nos salles françaises mis à part que c’est pop-corn obligatoire pour toute la famille. Je pense être le seul de la salle à ne pas avoir acheté de soda, hot-dog ou autres nourritures que l’on peut acheter. Il y avait même un McDo directement dans le hall.
 
