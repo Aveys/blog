@@ -23,7 +23,7 @@ On arrive sur la ville de Squamish où l’on s’arrête pour une petite balade
 
 ![Squamish](./squamish1.jpg)
 
-On arrive ensuite à Whistler, station de ski de luxe connue à travers tout l’Amérique du nord pour ses magnifiques pistes de ski et ses hôtels 4 étoiles. Dit comme ça, ça ne fait pas rêver mais c’est out de même un magnifique village dans un style alpin, complétement piétonnier. Il y a plein d’espaces vert, des monuments qui rappellent les JO de Vancouver de 2010 et des boutiques de vêtements techniques. Été oblige, on croise plein de Vététistes pleins de boues dans les rues. Comme quoi, c’est une ville classe mais on peut être crade.
+On arrive ensuite à Whistler, station de ski de luxe connue à travers toute l’Amérique du nord pour ses magnifiques pistes de ski et ses hôtels 4 étoiles. Dit comme ça, ça ne fait pas rêver mais c’est tout de même un magnifique village dans un style alpin, complétement piétonnier. Il y a beaucoup d’espaces vert, des monuments qui rappellent les JO de Vancouver de 2010 et des boutiques de vêtements techniques. Été oblige, on croise bon nombre de Vététistes, recouverts de boue, dans les rues. Comme quoi, c’est une ville classe mais on peut être crade.
 
 ![Whistler](./whistler1.jpg)
 ![Whistler](./whistler2.jpg)
@@ -31,14 +31,14 @@ On arrive ensuite à Whistler, station de ski de luxe connue à travers tout l�
 
 **Jeudi 18 Juillet**
 
-On se réveille avec un temps légèrement plus clément, qui nous permet d’apercevoir subrepticement le haut de la montagne d’où dévale les VTT. Beaucoup de route au programme aujourd’hui avec environ 4h-5h pour rejoindre la vallée de Vancouver et la ville de Hope qui est notre prochain arrêt pour quelques jours. On commence déjà par passer le long de l’aéroport de Whistler qui s’avère être … un lac ! Pour venir par les airs dans le coin, y'a pas le choix : hélicoptère ou Hydravion. On s’arrête ensuite pour aller voir les Nairns Falls accessible après 30min de marche.
+On se réveille avec un temps légèrement plus clément, qui nous permet d’apercevoir subrepticement le haut de la montagne d’où dévale les VTT. Beaucoup de route au programme aujourd’hui avec environ 4h-5h pour rejoindre la vallée de Vancouver et la ville de Hope qui est notre prochain arrêt pour quelques jours. On commence déjà par longer l’aéroport de Whistler qui s’avère être … un lac ! Pour venir par les airs dans le coin, y'a pas le choix : hélicoptère ou Hydravion. On s’arrête ensuite pour aller voir les Nairns Falls accessibles après 30min de marche.
 
 ![Nairns Falls](./nairns1.jpg)
 ![Nairns Falls](./nairns2.jpg)
 ![Nairns Falls](./nairns3.jpg)
 ![Nairns Falls](./nairns4.jpg)
 
-Le reste de la route est magnifique : On alterne entre longer de magnifiques lacs et passer le long de torrent qui dévalent la montagne; le tout sous des pics enneigés et des glaciers au loin sur les sommets. On aurait voulu voir Joffre Lakes Park mais le parc était complet. Une prochaine fois car vu les photos du lieu, ça a l’air exceptionnel. 
+Le reste de la route est magnifique : la route longe de magnifiques lacs et passe le long de torrents qui dévalent la montagne; le tout sous des pics enneigés et des glaciers visibles au loin sur les sommets. On aurait voulu voir Joffre Lakes Park mais le parc était complet. Une prochaine fois car vu les photos du lieu, ça a l’air exceptionnel. 
 
 ![Les montagnes de BC](./montagne1.jpg)
 ![Les montagnes de BC](./montagne2.jpg)
@@ -58,7 +58,7 @@ Journée repos où l’on profite d’avoir un Airbnb pour 2 jours pour explorer
 ![Kawkawa Lake](./kawkawa1.jpg)
 ![Kawkawa Lake](./kawkawa2.jpg)
 
-On va ensuite explorer les tunnels othello dans le Coquihalla Canyon. Ce sont d’ancien tunnels de chemin de fer qui passe dans un canyon. Une lampe est recommandée pour la visite mais le Flash d’un téléphone suffit amplement
+On va ensuite explorer les tunnels othello dans le Coquihalla Canyon. Ce sont d’anciens tunnels de chemin de fer qui passent dans un canyon. Une lampe est recommandée pour la visite mais le Flash d’un téléphone suffit amplement
 
 ![Othello tunnels](./othello1.jpg)
 ![Othello tunnels](./othello2.jpg)
@@ -67,7 +67,7 @@ Retour ensuite à Hope pour la fin de journée
 
 **Samedi 20 Juillet**
 
-On commence à amorcer notre retour vers Vancouver. On décide d’aller passer une partie de l’après-midi à Harrison Hot Spring, station thermale au bord du lac très sympa qui est la dernière ville avant le Sasquatch Provincal park où vivrait cet animal légendaire qu’on appelle aussi « Big Foot » on en retrouve quelques statues dans la ville.
+On commence à amorcer notre retour vers Vancouver. On décide d’aller passer une partie de l’après-midi à Harrison Hot Spring, station thermale au bord du lac qui est la dernière ville avant le Sasquatch Provincal park où vivrait cet animal légendaire qu’on appelle aussi « Big Foot » on en retrouve quelques statues dans la ville.
 
 ![Harrison Hot springs](./harrisson1.jpg)
 ![Harrison Hot springs](./harrisson2.jpg)
@@ -75,14 +75,14 @@ On commence à amorcer notre retour vers Vancouver. On décide d’aller passer 
 ![Harrison Hot springs](./harrisson4.jpg)
 ![Harrison Hot springs](./harrisson5.jpg)
 
-On va ensuite récupérer notre Airbnb du soir à Abbotsford à quelques kilomètres de la frontière américaine. On est dans un lotissement avec une vue magnifique sur le Mont Baker, l’un des volcans des cascades américaine qui culmine à plus de 3200m. Après 3 semaines d’essais infructueux au Mt St-helens et le Mt Rainier, enfin j’en vois un !
+On va ensuite récupérer notre Airbnb du soir à Abbotsford à quelques kilomètres de la frontière américaine. On est dans un lotissement avec une vue magnifique sur le Mont Baker, l’un des volcans des cascades américaines qui culmine à plus de 3200m. Après 3 semaines d’essais infructueux au Mt St-helens et le Mt Rainier, enfin j’en vois un !
 
 ![Mont baker](./baker.jpg)
 
-Et on finit la soirée chez [Field House Brewing](https://fieldhousebrewing.com/) qui font d’excellente bière et surtout des Taco à tomber par terre. Un vrai délice dans un cadre charmant. Je vous recommande fortement de vous y arrêter si vous passez dans le coin.
+On termine la soirée chez [Field House Brewing](https://fieldhousebrewing.com/) qui font d’excellentes bières et surtout des Taco à tomber par terre. Un vrai délice dans un cadre charmant. Je vous recommande fortement de vous y arrêter si vous passez dans le coin.
 
 ![Field House Brewing](./field1.jpg)
 ![Field House Brewing](./field2.jpg)
 ![Field House Brewing](./field3.jpg)
 
-Encore une bonne soirée en somme. Mais demain, c’est le dernier jour pour mes parents sur les terres canadienne. On profitera donc une dernière fois de Vancouver après ce fabuleux trajet dans les montagnes de la Colombie-Britannique.
+Encore une bonne soirée en somme. Mais demain, c’est le dernier jour pour mes parents sur les terres canadiennes. On profitera donc une dernière fois de Vancouver après ce fabuleux trajet dans les montagnes de la Colombie-Britannique.
