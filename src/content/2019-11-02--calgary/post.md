@@ -16,19 +16,19 @@ J’ai été réveillé en pleine nuit par des pluies torrentielles qui se sont 
 ![Golden](./golden1.jpg)
 ![Golden](./golden2.jpg)
 
-Je pars vers 9h et commence à rouler vers Lake Louise dans le parc national de Banff. J’ai déjà visité ce parc trois ans auparavant et c’est certainement l’un des plus beaux endroits que j’ai pu visiter sur terre. Impossible donc de ne pas m’arrêter dans ces petits paradis que sont le lac louise, le lac moraine et le lac Minnewanka, et ce malgré la pluie. Au fur et à mesure que je m’enfonce dans la montagne, le temps alterne entre averses et éclaircies donnant une ambiance incroyable au paysage, comme si de la fumée sortait de la forêt. J’en profite pour avancer ma montre d’une heure à mon entrée en Alberta. Eh oui, je commence à remonter les fuseaux horaires !
+Je pars vers 9h et commence à rouler vers Lake Louise dans le parc national de Banff. J’ai déjà visité ce parc trois ans auparavant et c’est certainement l’un des plus beaux endroits que j’ai pu visiter sur terre. Impossible donc de ne pas m’arrêter dans ces petits paradis que sont le lac Louise, le lac Moraine et le lac Minnewanka, et ce malgré la pluie. Au fur et à mesure que je m’enfonce dans la montagne, le temps alterne entre averses et éclaircies donnant une ambiance incroyable au paysage, comme si de la fumée sortait de la forêt. J’en profite pour avancer ma montre d’une heure à mon entrée en Alberta. Eh oui, je commence à remonter les fuseaux horaires !
 
 ![Route vers Lake Louise](./route1.jpg)
 ![Route vers Lake Louise](./route2.jpg)
 
-J’arrive ensuite au lac Louise. Il faut arriver tôt pour pouvoir se garer en haut du parc près du lac sinon il faut se garer tout en bas et prendre les navettes gratuites. Le lac louise : c’est une photo de carte postale : Un lac de glacier laiteux entouré de montagnes et glacier et bordé de l’autre côté par un magnifique hôtel de luxe. L’hiver, le lac se transforme en patinoire naturelle. Lieu très touristique oblige: des bus arrivent toutes les 10min pour déverser leur flot de visiteurs qui s’arrêtent 30min prendre quelques photos et repartent aussi vite vers la prochaine attraction de la journée. Il est possible de faire le tour du lac à pied mais l’ayant déjà fait et vu le monde autour, j’ai préféré repartir rapidement vers le lac Moraine voisin, lui aussi soumis à un quota de place de stationnement.
+J’arrive ensuite au lac Louise. Il faut arriver tôt pour pouvoir se garer en haut du parc près du lac sinon il faut se garer tout en bas et prendre les navettes gratuites. Le lac Louise : c’est une photo de carte postale. Un lac de glacier laiteux entouré de montagnes et glacier et bordé de l’autre côté par un magnifique hôtel de luxe. L’hiver, le lac se transforme en patinoire naturelle. Lieu très touristique oblige: des bus arrivent toutes les 10min pour déverser leur flot de visiteurs qui s’arrêtent 30min pour prendre quelques photos et repartent aussi vite vers la prochaine attraction de la journée. Il est possible de faire le tour du lac à pied mais l’ayant déjà fait et vu le monde autour, j’ai préféré repartir rapidement vers le lac Moraine voisin, lui aussi soumis à un quota de place de stationnement.
 
 ![Lac Louise](./louise1.jpg)
 ![Lac Louise](./louise2.jpg)
 ![Lac Louise](./louise3.jpg)
 ![Lac Louise](./louise4.jpg)
 
-Je me rends au lac Moraine sous une énorme averse. Je reste ainsi plus de 30min dans ma voiture à attendre que ça se calme et j’ai plutôt bien fait ! Une fois la pluie passée, le soleil perce et c’est là que le lac Moraine apporte tout sa splendeur. Je suis resté une heure sur les rochers juste à contempler ce lac.
+Je me rends au lac Moraine sous une énorme averse. Je reste ainsi plus de 30min dans ma voiture à attendre que ça se calme et j’ai plutôt bien fait ! Une fois la pluie passée, le soleil perce et c’est là que le lac Moraine apporte toute sa splendeur. Je suis resté une heure sur les rochers juste à contempler ce lac.
 
 ![lac Moraine](./moraine1.jpg)
 ![lac Moraine](./moraine2.jpg)
