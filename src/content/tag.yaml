@@ -61,3 +61,6 @@
 - id: Alberta
   description: Tous les articles qui se passent en Alberta, Canada
   image: img/ab.jpg
+- id: Ontario
+  description: Tous les articles qui se passent en Ontario, Canada
+  image: img/on.png
