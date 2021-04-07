@@ -8,7 +8,7 @@ tags:
   - Quebec
 draft: false
 ---
-**Mercredi 7 Aout ** 
+**Mercredi 7 Aout** 
 
 Aujourd’hui, [ça fait 2 ans](https://foxtrotteur.fr/arrivee-montreal/post/) que j’ai quitté la France. 2 ans que j’ai laissé travail, famille, amis derrière moi pour me plonger dans l’inconnu. Vous avez pu suivre mes aventures à travers toute l’Amérique du Nord ici et au moment du retour … rien, le silence total. Et pourtant il s’es est passé des choses depuis Aout 2019 : un établissement durable à Montréal, un appartement, un travail, des petits voyages dans le Québec, des chalets, une pandémie mondiale. Pourquoi ne pas avoir continué à écrire ? Je vais vous l’expliquer mais tout d’abord, reprenons tout cela de façon chronologique.
 
@@ -31,6 +31,10 @@ Après cette petite péripétie, il était temps de remplir les caisses qui sont
 L’émerveillement et les activités pour découvrir la ville aura été de courte durée. Avec le Coronavirus, les frontières se ferment et ne se rouvrent pas. Adieu les week-ends prévus à New-York ou Boston, au revoir les voyages dans les caraïbes, Bye-bye les retours en France … C’est un coup dur pour moi. Plus de bureaux, du télétravail forcé et une routine de confiné s’installe. Mais mine de rien, je me sens bien à Montréal. Sa douceur de vivre, la proximité du monde entier dans ses épiceries et son énergie débordante font que l’idée de tout abandonner et de rentrer en France ne me traverse pas l’esprit. De toute façon, c’est partout pareil …. J’arrive néanmoins à passer le mois d’aout en France pour revoir du monde après 1 an et demi loin mon pays natal. Ça fait du bien de revenir mais aussi de se rendre compte à quel point notre vision du monde a changé.
 
 ![la neige](./photo2.jpg)
+
+Je repense souvent à mon voyage de 3 mois. J'en garde finalement un sentiment mitigé. J'ai vécu des moments extraordianire sur les routes du Canada et des USA mais les vivre seul, c'est finalement les vivre à moitié. Je n'ai rien partagé durant ce voyage et la solitude m'a finalement rattrapé sur la fin du trajet. J'en néanmoins garde de magnifiques photos, pleins d'endroits oú je veux retourner avec des amis et surtout un timing parfait, juste avant la crise du coronavirus. En cadeau, je vous laisse cette carte détaillé du tracé GPS de mon voyage de 3 mois ! 
+
+<iframe src="https://foxtrotteur-map.netlify.app/" width="600" height="400" />
 
 **2 ans après, on en est où ?**
 
