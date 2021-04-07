@@ -39,7 +39,7 @@ const config: WebsiteConfig = {
   siteUrl: 'https://foxtrotteur.fr',
   facebook: 'https://fb.me/Foxtrotteur',
   twitter: 'https://twitter.com/fofoxfra',
-  mapsKey: 'AIzaSyCNyWbUTd1wdE2oICUcXHvJ--2dexEwX3w',
+  mapsKey: 'AIzaSyBXLuGzsAGeYLURQJMIDE8zKs14DNPilQs',
   showSubscribe: false
 };
 

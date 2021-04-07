@@ -18,6 +18,7 @@ class LocationMap extends React.Component<LocationMapProps> {
         return (<iframe
             width={this.props.width}
             height={this.props.height}
+            loading="lazy"
             frameBorder="0" style={{border: 0}}
             src={this.generateSource()} allowFullScreen>
         </iframe>);
